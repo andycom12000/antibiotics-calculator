@@ -1,10 +1,13 @@
 /* Page wiring only. Every calculation lives in calc.js (AntiCalc), and all
- * clinical data comes from data.js, which is generated from the Google Sheet. */
+ * clinical data comes from data.js, which is generated from the Google Sheet.
+ * pending-rules.js (AntiPending) fills a few empty Sheet cells with rules that
+ * are still waiting for clinical review; those are shown marked 待確認. */
 (function () {
     'use strict';
 
     const DATA = window.ANTI_DATA;
     const C = window.AntiCalc;
+    const P = window.AntiPending;
     const STORAGE_KEY = 'anti-calc-state-v2';
 
     const CATEGORY_CSS = {
@@ -174,11 +177,15 @@
         }
     }
 
+    const PENDING_BADGE = '<span class="pending-badge">待確認</span>';
+
     function doseHtml(reg, renal) {
         if (!renal.band) return '<span class="dose dose-empty">—</span>';
-        if (reg.missing === 'weightKg') return '<span class="dose dose-missing">需輸入體重</span>';
+        const badge = reg.pending ? PENDING_BADGE : '';
+        const title = reg.pending ? ` title="${escapeHtml(reg.source)}"` : '';
+        if (reg.missing === 'weightKg') return `<span class="dose dose-missing">需輸入體重</span>${badge}`;
         if (!reg.text) return '<span class="dose dose-empty">—</span>';
-        return `<span class="dose">${escapeHtml(reg.text)}</span>`;
+        return `<span class="dose${reg.pending ? ' dose-pending' : ''}"${title}>${escapeHtml(reg.text)}</span>${badge}`;
     }
 
     function renderResults(inputs, renal) {
@@ -194,8 +201,8 @@
         const ctx = { sex: inputs.sex, weightKg: inputs.weightKg, heightCm: inputs.heightCm };
 
         el.results.innerHTML = shown.map(drug => {
-            const regs = C.regimens(drug, renal.band, ctx);
-            const notes = C.drugNotes(drug);
+            const regs = P.fillRegimens(drug, C.regimens(drug, renal.band, ctx), renal, inputs);
+            const notes = P.fillTextNote(drug, C.drugNotes(drug), renal, inputs);
             const rows = regs.map(r => `
                 <div class="dosage-item">
                     <span class="indication">${escapeHtml(r.route || '')}</span>
@@ -207,8 +214,8 @@
                     <p>${escapeHtml(notes.caution.trim())}</p>
                 </div>` : '';
             const textNote = notes.textNote ? `
-                <div class="comments-section">
-                    <h5>文字備註產生器</h5>
+                <div class="comments-section${notes.textNotePending ? ' pending' : ''}"${notes.textNotePending ? ` title="${escapeHtml(notes.textNoteSource)}"` : ''}>
+                    <h5>文字備註產生器${notes.textNotePending ? PENDING_BADGE : ''}</h5>
                     <p>${escapeHtml(String(notes.textNote).trim())}</p>
                 </div>` : '';
             return `

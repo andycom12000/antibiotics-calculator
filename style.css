@@ -1151,3 +1151,25 @@ h3 {
     font-size: 0.75rem;
     color: var(--text-muted);
 }
+
+/* Rules not from the Sheet, waiting for clinical review (pending-rules.js) */
+.pending-badge {
+    display: inline-block;
+    margin-left: 0.4rem;
+    padding: 0 0.4rem;
+    border-radius: 4px;
+    background: #7c3aed;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.dose-pending {
+    border-bottom: 2px dashed #7c3aed;
+}
+
+.comments-section.pending {
+    border-left-color: #7c3aed;
+}

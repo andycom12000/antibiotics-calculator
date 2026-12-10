@@ -45,6 +45,7 @@ services:
       - ./script.js:/usr/share/nginx/html/script.js:ro
       - ./admin.js:/usr/share/nginx/html/admin.js:ro
       - ./calc.js:/usr/share/nginx/html/calc.js:ro
+      - ./pending-rules.js:/usr/share/nginx/html/pending-rules.js:ro
       - ./data.js:/usr/share/nginx/html/data.js:ro
       - ./style.css:/usr/share/nginx/html/style.css:ro
       - ./admin.css:/usr/share/nginx/html/admin.css:ro

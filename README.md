@@ -10,6 +10,7 @@
 - `calc.js`：Sheet 的計算邏輯（CrCl、腎功能區間、篩選、體重劑量公式），每條規則都註明來自哪一格。
 - `data.js`：由 Sheet 的「資料區」自動產生，不要手動修改。
 - `script.js`：頁面互動。
+- `pending-rules.js`：Sheet 劑量格空白、依仿單或指引補上的規則（Vancomycin、Colistin IV、Polymyxin B、Ganciclovir IV、Amphotericin B、Cefiderocol），**尚待臨床確認**，網頁上標示「待確認」。說明見 [docs/pending-review.md](docs/pending-review.md)。
 - 邏輯說明與 Sheet 待確認事項：[docs/sheet-logic.md](docs/sheet-logic.md)
 
 ### 更新資料
