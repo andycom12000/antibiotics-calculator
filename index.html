@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anti 自動計算機 - 臨床決策支援</title>
+    <title>Anti 自動計算機</title>
     <link rel="stylesheet" href="style.css">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600&display=swap"
@@ -13,12 +13,10 @@
 
 <body>
     <div class="app-container">
-        <!-- Sidebar: Patient Inputs -->
         <aside class="sidebar">
             <header class="app-header">
                 <h1>Anti 計算機</h1>
-                <p>臨床決策支援系統</p>
-                <a href="/admin" class="admin-link">Admin</a>
+                <p>Ref: 熱病 &amp; UpToDate</p>
             </header>
 
             <section class="patient-info">
@@ -28,145 +26,130 @@
                         <input type="checkbox" id="manual-crcl-toggle">
                         <span class="slider"></span>
                     </label>
-                    <label class="manual-label" for="manual-crcl-toggle">手動輸入 CrCl (ml/min)</label>
+                    <label class="manual-label" for="manual-crcl-toggle">手動輸入 CrCl</label>
                 </div>
 
                 <div id="patient-inputs-wrapper">
                     <div class="input-grid">
-                        <div class="input-group">
-                            <label>性別</label>
+                        <div class="input-group crcl-input">
+                            <label for="gender">Gender</label>
                             <select id="gender">
-                                <option value="male">男性 (Male)</option>
-                                <option value="female">女性 (Female)</option>
+                                <option value="M">M</option>
+                                <option value="F">F</option>
                             </select>
                         </div>
-                        <div class="input-group">
-                            <label>年齡</label>
-                            <input type="number" id="age" placeholder="歲" value="65">
+                        <div class="input-group crcl-input" data-warn="age">
+                            <label for="age">Age (y/o)</label>
+                            <input type="number" id="age" min="0" step="1" inputmode="numeric">
                         </div>
-                        <div class="input-group">
-                            <label>體重 (kg)</label>
-                            <input type="number" id="weight" placeholder="kg" value="60">
+                        <div class="input-group" data-warn="weightKg">
+                            <label for="weight">Weight (kg)</label>
+                            <input type="number" id="weight" min="0" step="0.1" inputmode="decimal">
                         </div>
-                        <div class="input-group">
-                            <label>Creatinine (mg/dL)</label>
-                            <input type="number" id="creatinine" step="0.1" placeholder="Cr" value="1.0">
+                        <div class="input-group crcl-input" data-warn="creatinine">
+                            <label for="creatinine">Creatinine (mg/dL)</label>
+                            <input type="number" id="creatinine" min="0" step="0.01" inputmode="decimal">
                         </div>
-
                         <div class="input-group manual-crcl-input">
-                            <label>手動 CrCl (ml/min)</label>
-                            <input type="number" id="manual-crcl" placeholder="輸入 CrCl" step="0.1">
+                            <label for="manual-crcl">CrCl (ml/min)</label>
+                            <input type="number" id="manual-crcl" min="0" step="0.1" inputmode="decimal">
+                        </div>
+                        <div class="input-group height-input" hidden>
+                            <label for="height">Height (cm) · Amikacin</label>
+                            <input type="number" id="height" min="0" step="0.1" inputmode="decimal">
                         </div>
                     </div>
                     <div class="input-group dialysis-selector">
-                        <label>透析狀態 (Dialysis)</label>
+                        <label for="dialysis">Dialysis</label>
                         <select id="dialysis">
-                            <option value="none">Not under dialysis</option>
-                            <option value="HD">HD (Hemodialysis)</option>
-                            <option value="PD">PD (Peritoneal Dialysis)</option>
-                            <option value="CRRT">CRRT (Continuous RRT)</option>
+                            <option value="Not under dialysis">Not under dialysis</option>
+                            <option value="H/D">H/D</option>
+                            <option value="CRRT">CRRT</option>
                         </select>
                     </div>
-                </div> 
+                </div>
                 <div class="crcl-display">
-                    <span class="label">預估 CrCl:</span>
+                    <span class="label">CrCl</span>
                     <span id="crcl-value">--</span>
                     <span class="unit">ml/min</span>
+                    <span id="band-chip" class="band-chip"></span>
                 </div>
             </section>
 
             <section class="selection-section collapsible">
                 <div class="section-header" role="button" aria-expanded="true" tabindex="0">
-                    <h3>病原菌 Spectrum</h3>
+                    <h3>Spectrum</h3>
                     <span class="collapse-icon" aria-hidden="true">▼</span>
                 </div>
                 <div class="section-content">
-                    <div class="checkbox-grid" id="spectrum-grid">
-                        <label><input type="checkbox" value="Strep"> Strep.</label>
-                        <label><input type="checkbox" value="MSSA"> MSSA</label>
-                        <label><input type="checkbox" value="Efc"> E. faecalis</label>
-                        <label><input type="checkbox" value="GNB"> GNB</label>
-                        <label><input type="checkbox" value="Enbac"> Ent.bac</label>
-                        <label><input type="checkbox" value="PsA"> PsA</label>
-                        <label><input type="checkbox" value="Anae"> Anae (厭氧)</label>
-                    </div>
+                    <div class="checkbox-grid" data-filter-group="spectrum"></div>
                 </div>
             </section>
 
             <section class="selection-section collapsible">
                 <div class="section-header" role="button" aria-expanded="true" tabindex="0">
-                    <h3>抗藥性 / 特殊部位</h3>
+                    <h3>Resistance</h3>
                     <span class="collapse-icon" aria-hidden="true">▼</span>
                 </div>
                 <div class="section-content">
-                    <div class="checkbox-grid">
-                        <label><input type="checkbox" value="MRSA"> MRSA</label>
-                        <label><input type="checkbox" value="ESBL"> ESBL</label>
-                        <label><input type="checkbox" value="BBB"> CNS (BBB)</label>
-                        <label><input type="checkbox" value="Bili"> Biliary</label>
-                        <label><input type="checkbox" value="UTI"> UTI</label>
-                    </div>
+                    <div class="checkbox-grid" data-filter-group="resistance"></div>
+                </div>
+            </section>
+
+            <section class="selection-section collapsible">
+                <div class="section-header" role="button" aria-expanded="true" tabindex="0">
+                    <h3>Penetration</h3>
+                    <span class="collapse-icon" aria-hidden="true">▼</span>
+                </div>
+                <div class="section-content">
+                    <div class="checkbox-grid" data-filter-group="penetration"></div>
                 </div>
             </section>
 
             <section class="antibiotic-selector">
-                <h3>選擇抗生素</h3>
-                <p class="selector-hint">從篩選結果中選擇要查看的抗生素（可多選）<span id="filter-count" class="filter-count-badge"></span></p>
+                <h3>抗生素 <span id="filter-count" class="filter-count-badge"></span></h3>
                 <div id="antibiotic-multiselect" class="multiselect-container">
-                    <div class="multiselect-header" role="combobox" aria-expanded="false" aria-haspopup="listbox">
+                    <div class="multiselect-header" role="combobox" aria-expanded="false" aria-haspopup="listbox" tabindex="0">
                         <span id="selected-count">尚未選擇</span>
-                        <button type="button" class="multiselect-toggle">▼</button>
+                        <button type="button" class="multiselect-toggle" tabindex="-1">▼</button>
                     </div>
                     <div class="multiselect-dropdown" style="display: none;">
                         <div class="multiselect-search">
-                            <input type="text" id="antibiotic-search" placeholder="搜尋抗生素..." />
+                            <input type="text" id="antibiotic-search" placeholder="搜尋" />
                             <button type="button" id="select-all-btn" class="btn-select-all">全選</button>
                         </div>
-                        <div class="multiselect-options" id="multiselect-options">
-                            <!-- Options will be populated by JavaScript -->
-                        </div>
+                        <div class="multiselect-options" id="multiselect-options" role="listbox"></div>
                     </div>
                 </div>
             </section>
 
             <section class="reset-section">
-                <button type="button" id="reset-btn" class="btn-reset">重置表單</button>
+                <button type="button" id="reset-btn" class="btn-reset">重置</button>
             </section>
         </aside>
 
-        <!-- Main Content: Results -->
         <main class="main-content">
-
             <div id="mobile-coverage-summary" class="mobile-coverage-summary" style="display: none;">
-                <div class="mobile-coverage-header">覆蓋摘要</div>
                 <div id="mobile-covered" class="mobile-coverage-tags"></div>
                 <div id="mobile-uncovered" class="mobile-coverage-tags"></div>
             </div>
-
-            <div id="results-area" class="results-grid">
-                <!-- Antibiotic cards will be injected here -->
-            </div>
-
+            <div id="results-area" class="results-grid"></div>
         </main>
 
-        <!-- Right Panel: Coverage Analysis -->
         <aside class="coverage-panel">
             <section class="coverage-section covered">
-                <h3>✓ 已覆蓋病原菌</h3>
-                <div id="covered-pathogens" class="pathogen-list">
-                    <p class="empty-hint">尚未選擇抗生素</p>
-                </div>
+                <h3>✓ Covered</h3>
+                <div id="covered-pathogens" class="pathogen-list"></div>
             </section>
             <section class="coverage-section uncovered">
-                <h3>✗ 未覆蓋病原菌</h3>
-                <div id="uncovered-pathogens" class="pathogen-list">
-                    <p class="empty-hint">尚未選擇抗生素</p>
-                </div>
+                <h3>✗ Not covered</h3>
+                <div id="uncovered-pathogens" class="pathogen-list"></div>
             </section>
         </aside>
     </div>
+    <footer class="app-footer">Made by TPECH/DZP53 · 資料 <span id="data-version"></span></footer>
     <script src="data.js"></script>
-    <script src="api.js"></script>
+    <script src="calc.js"></script>
     <script src="script.js"></script>
 </body>
 

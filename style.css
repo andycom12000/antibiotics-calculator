@@ -166,9 +166,10 @@ h3 {
 
 /* Manual mode: hide the normal inputs and show a single CrCl input inside the grid */
 .manual-crcl-input { display: none; }
-#patient-inputs-wrapper.manual-on .input-grid .input-group:not(.manual-crcl-input) { display: none; }
-#patient-inputs-wrapper.manual-on .manual-crcl-input { display: block; grid-column: 1 / -1; }
-#patient-inputs-wrapper.manual-on .dialysis-selector { display: none; }
+/* Manual CrCl replaces gender / age / creatinine only: weight still drives weight-based doses
+   and dialysis still overrides CrCl, as in the Sheet. */
+#patient-inputs-wrapper.manual-on .input-grid .crcl-input { display: none; }
+#patient-inputs-wrapper.manual-on .manual-crcl-input { display: block; }
 
 /* Switch styling */
 .switch {
@@ -1083,3 +1084,70 @@ h3 {
     border-color: #7dd3fc;
 }
 
+
+
+/* ─── Sheet-faithful calculator additions ─────────────────── */
+[hidden] { display: none !important; }
+
+.input-group.input-warning input {
+    border-color: #ef4444;
+    background: #fef2f2;
+}
+.input-group.input-warning label::after {
+    content: ' ❗❗';
+}
+
+.band-chip:not(:empty) {
+    display: inline-block;
+    margin-left: 0.5rem;
+    padding: 0.1rem 0.6rem;
+    border-radius: 999px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.checkbox-grid label.no-data {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.multiselect-group {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    padding: 0.35rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #334155;
+    border-left: 4px solid transparent;
+    background: #f8fafc !important;
+}
+.multiselect-option { font-size: 0.85rem; }
+.multiselect-empty {
+    padding: 1rem;
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.dosage-item { gap: 1rem; }
+.dosage-item .dose { white-space: pre-line; }
+.dosage-item .dose-empty { color: #94a3b8; font-weight: 400; }
+.dosage-item .dose-missing { color: #b45309; font-size: 0.9rem; }
+
+.comments-section.caution {
+    background: #fef2f2;
+    border-left-color: #ef4444;
+}
+.comments-section.caution h5 { color: #991b1b; }
+.comments-section.caution p { color: #7f1d1d; }
+
+.app-footer {
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}

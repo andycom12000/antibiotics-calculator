@@ -1,744 +1,318 @@
-// State management
-let selectedAntibiotics = new Set();    // Set of antibiotic names
-let filteredAntibiotics = [];           // Array of API-format antibiotic objects
-let allAntibiotics = [];                // Full list from API or data.js
+/* Page wiring only. Every calculation lives in calc.js (AntiCalc), and all
+ * clinical data comes from data.js, which is generated from the Google Sheet. */
+(function () {
+    'use strict';
 
-// All pathogens with display names (used for coverage panel)
-const ALL_PATHOGENS = {
-    // Coverage pathogens (spectrum)
-    'Strep': 'Streptococcus',
-    'MSSA': 'MSSA',
-    'Efc': 'E. faecalis',
-    'Efm': 'E. faecium',
-    'GNB': 'GNB (一般)',
-    'Enbac': 'Enterobacter',
-    'PsA': 'Pseudomonas',
-    'Anae': '厭氧菌',
-    'Atyp': 'Atypical',
-    // Resistance pathogens
-    'MRSA': 'MRSA',
-    'ESBL': 'ESBL',
-    'VRE': 'VRE',
-    'MDRAB': 'MDRAB',
-    'CRKP': 'CRKP'
-};
+    const DATA = window.ANTI_DATA;
+    const C = window.AntiCalc;
+    const STORAGE_KEY = 'anti-calc-state-v2';
 
-// Category display order and UI class mapping
-const CATEGORY_ORDER = {
-    'penicillin': 1,
-    'cephalosporin': 2,
-    'carbapenem': 3,
-    'fluoroquinolone': 4,
-    'quinolone': 4,           // alias
-    'glycopeptide': 5,
-    'oxazolidinone': 6,
-    'tetracycline': 7,
-    'macrolide': 8,
-    'lincosamide': 9,
-    'polymyxin': 10,
-    'aminoglycoside': 11,
-    'other': 12
-};
-
-// Map API categories to CSS class names
-function categoryToCssClass(category) {
-    const mapping = {
-        'penicillin': 'penicillin',
-        'cephalosporin': 'cephalosporin',
-        'carbapenem': 'carbapenem',
-        'fluoroquinolone': 'quinolone',
-        'glycopeptide': 'glycopeptide',
-        'oxazolidinone': 'glycopeptide',  // similar color
-        'tetracycline': 'other',
-        'macrolide': 'other',
-        'lincosamide': 'other',
-        'polymyxin': 'other',
-        'aminoglycoside': 'other',
-        'other': 'other',
+    const CATEGORY_CSS = {
+        'Penicillins': 'penicillin',
+        'Cephalosporins': 'cephalosporin',
+        'Carbapenems': 'carbapenem',
+        'Fluoroquinolone': 'quinolone',
+        'Glyco/Lipo': 'glycopeptide',
+        'Oxazolid': 'glycopeptide',
     };
-    return mapping[category] || 'other';
-}
+    const cssFor = (drug) => CATEGORY_CSS[drug.category] || 'other';
 
-document.addEventListener('DOMContentLoaded', async () => {
-    const inputs = ['gender', 'age', 'weight', 'creatinine'];
-    const inputElements = inputs.map(id => document.getElementById(id));
-    const crclDisplay = document.getElementById('crcl-value');
-    const resultsArea = document.getElementById('results-area');
-    const summaryText = document.getElementById('summary-text');
-    const manualToggle = document.getElementById('manual-crcl-toggle');
-    const manualInput = document.getElementById('manual-crcl');
-    const inputsWrapper = document.getElementById('patient-inputs-wrapper');
-    const dialysisSelect = document.getElementById('dialysis');
+    const $ = (id) => document.getElementById(id);
+    const el = {
+        manualToggle: $('manual-crcl-toggle'),
+        wrapper: $('patient-inputs-wrapper'),
+        gender: $('gender'),
+        age: $('age'),
+        weight: $('weight'),
+        creatinine: $('creatinine'),
+        manual: $('manual-crcl'),
+        height: $('height'),
+        heightGroup: document.querySelector('.height-input'),
+        dialysis: $('dialysis'),
+        crclBox: document.querySelector('.crcl-display'),
+        crclValue: $('crcl-value'),
+        crclUnit: document.querySelector('.crcl-display .unit'),
+        bandChip: $('band-chip'),
+        filterCount: $('filter-count'),
+        multiselect: $('antibiotic-multiselect'),
+        msHeader: document.querySelector('.multiselect-header'),
+        msDropdown: document.querySelector('.multiselect-dropdown'),
+        msOptions: $('multiselect-options'),
+        selectedCount: $('selected-count'),
+        search: $('antibiotic-search'),
+        selectAll: $('select-all-btn'),
+        reset: $('reset-btn'),
+        results: $('results-area'),
+        covered: $('covered-pathogens'),
+        uncovered: $('uncovered-pathogens'),
+        mobileSummary: $('mobile-coverage-summary'),
+        mobileCovered: $('mobile-covered'),
+        mobileUncovered: $('mobile-uncovered'),
+        dataVersion: $('data-version'),
+    };
 
-    // Multiselect elements
-    const multiselectContainer = document.getElementById('antibiotic-multiselect');
-    const multiselectHeader = multiselectContainer.querySelector('.multiselect-header');
-    const multiselectDropdown = multiselectContainer.querySelector('.multiselect-dropdown');
-    const multiselectOptions = document.getElementById('multiselect-options');
-    const selectedCountSpan = document.getElementById('selected-count');
-    const searchInput = document.getElementById('antibiotic-search');
+    const selected = new Set(); // drug.name (exact Sheet text)
+    const filterBoxes = new Map(); // column → checkbox
+    let listed = DATA.drugs;
 
-    // ─── Initialize data ─────────────────────────────────────
+    const escapeHtml = (s) => String(s)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    const num = (input) => (input.value.trim() === '' ? NaN : Number(input.value));
 
-    // Show loading state
-    resultsArea.innerHTML = '<div class="empty-state">載入中...</div>';
+    // ─── Build filter checkboxes from the data ───────────────
 
-    allAntibiotics = await ApiClient.init();
-    filteredAntibiotics = allAntibiotics;
+    const columnsWithData = new Set(DATA.filters
+        .filter(f => DATA.drugs.some(d => d.rows.some(r => r.coverage[f.column])))
+        .map(f => f.column));
 
-    console.log(`[App] Loaded ${allAntibiotics.length} antibiotics (backend: ${ApiClient.isBackendAvailable})`);
-
-    // ─── Event listeners ─────────────────────────────────────
-
-    inputElements.forEach(el => el.addEventListener('input', updateUI));
-    document.querySelectorAll('input[type="checkbox"]').forEach(el => {
-        if (el.id !== 'manual-crcl-toggle') el.addEventListener('change', updateUI);
-    });
-
-    // Manual CrCl toggle
-    manualToggle.addEventListener('change', () => {
-        const manualOn = manualToggle.checked;
-        if (manualOn) {
-            if (inputsWrapper) inputsWrapper.classList.add('manual-on');
-            if (manualInput) manualInput.focus();
-            document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
-                if (cb.id && cb.id !== 'manual-crcl-toggle') cb.checked = false;
-            });
-        } else {
-            if (inputsWrapper) inputsWrapper.classList.remove('manual-on');
-            if (manualInput) manualInput.value = '';
+    for (const f of DATA.filters) {
+        const grid = document.querySelector(`[data-filter-group="${f.group}"]`);
+        const label = document.createElement('label');
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.value = f.column;
+        if (!columnsWithData.has(f.column)) {
+            box.disabled = true;
+            label.classList.add('no-data');
+            label.title = '表單此欄沒有資料';
         }
-        inputElements.forEach(el => el.disabled = manualOn);
-        updateUI();
-    });
-    if (manualInput) manualInput.addEventListener('input', updateUI);
-
-    if (manualToggle && manualToggle.checked) {
-        if (inputsWrapper) inputsWrapper.classList.add('manual-on');
-        if (manualInput) manualInput.focus();
-        inputElements.forEach(el => el.disabled = true);
+        label.append(box, ' ' + f.label);
+        grid.appendChild(label);
+        filterBoxes.set(f.column, box);
+        box.addEventListener('change', update);
     }
 
-    dialysisSelect.addEventListener('change', updateUI);
+    // ─── State ───────────────────────────────────────────────
 
-    // Reset button
-    const resetBtn = document.getElementById('reset-btn');
-    resetBtn.addEventListener('click', () => {
-        const collapsibleSections = document.querySelectorAll('.collapsible');
-        const collapsedStates = Array.from(collapsibleSections).map(section =>
-            section.classList.contains('collapsed')
-        );
-
-        document.querySelectorAll('.selection-section input[type="checkbox"]').forEach(cb => {
-            cb.checked = false;
-        });
-
-        selectedAntibiotics.clear();
-        searchInput.value = '';
-        selectedCountSpan.textContent = '尚未選擇';
-
-        updateUI();
-
-        collapsibleSections.forEach((section, index) => {
-            if (collapsedStates[index]) {
-                section.classList.add('collapsed');
-            } else {
-                section.classList.remove('collapsed');
-            }
-        });
-    });
-
-    // Multiselect toggle
-    multiselectHeader.addEventListener('click', () => {
-        const isVisible = multiselectDropdown.style.display === 'block';
-        multiselectDropdown.style.display = isVisible ? 'none' : 'block';
-        multiselectHeader.setAttribute('aria-expanded', String(!isVisible));
-
-        // Dynamic height: limit dropdown to available viewport space
-        if (!isVisible) {
-            const rect = multiselectDropdown.getBoundingClientRect();
-            const availableHeight = window.innerHeight - rect.top - 16;
-            multiselectDropdown.style.maxHeight = Math.max(150, availableHeight) + 'px';
-        }
-    });
-
-    document.addEventListener('click', (e) => {
-        if (!multiselectContainer.contains(e.target)) {
-            multiselectDropdown.style.display = 'none';
-            multiselectHeader.setAttribute('aria-expanded', 'false');
-        }
-    });
-
-    searchInput.addEventListener('input', (e) => {
-        const searchTerm = e.target.value.toLowerCase();
-        const options = multiselectOptions.querySelectorAll('.multiselect-option');
-        options.forEach(option => {
-            const text = option.textContent.toLowerCase();
-            option.style.display = text.includes(searchTerm) ? 'flex' : 'none';
-        });
-    });
-
-    // Select all / deselect all
-    const selectAllBtn = document.getElementById('select-all-btn');
-    selectAllBtn.addEventListener('click', () => {
-        const allSelected = filteredAntibiotics.length > 0 &&
-            filteredAntibiotics.every(a => selectedAntibiotics.has(a.name));
-
-        if (allSelected) {
-            selectedAntibiotics.clear();
-            selectAllBtn.textContent = '全選';
-        } else {
-            filteredAntibiotics.forEach(a => selectedAntibiotics.add(a.name));
-            selectAllBtn.textContent = '取消全選';
-        }
-
-        multiselectOptions.querySelectorAll('.multiselect-option').forEach(option => {
-            const checkbox = option.querySelector('input[type="checkbox"]');
-            const label = option.querySelector('label');
-            const name = label ? label.textContent : '';
-            const isSelected = selectedAntibiotics.has(name);
-            checkbox.checked = isSelected;
-            option.classList.toggle('selected', isSelected);
-        });
-
-        updateSelectedCount();
-        renderResults();
-        updateSummary(calculateCrCl(), getSelectedCriteria());
-        updateCoveragePanel();
-    });
-
-    // ─── Core functions ──────────────────────────────────────
-
-    function calculateCrCl() {
-        const manualOn = manualToggle && manualToggle.checked;
-        if (manualOn && manualInput) {
-            const manualVal = parseFloat(manualInput.value);
-            if (isNaN(manualVal) || manualVal <= 0) return null;
-            return manualVal.toFixed(1);
-        }
-
-        const gender = document.getElementById('gender').value;
-        const age = parseFloat(document.getElementById('age').value);
-        const weight = parseFloat(document.getElementById('weight').value);
-        const cr = parseFloat(document.getElementById('creatinine').value);
-
-        if (!age || !weight || !cr) return null;
-
-        let crcl = ((140 - age) * weight) / (72 * cr);
-        if (gender === 'female') {
-            crcl *= 0.85;
-        }
-        return crcl.toFixed(1);
+    function readInputs() {
+        const manualOn = el.manualToggle.checked;
+        return {
+            sex: el.gender.value,
+            age: num(el.age),
+            weightKg: num(el.weight),
+            creatinine: num(el.creatinine),
+            heightCm: num(el.height),
+            dialysis: el.dialysis.value,
+            manualCrcl: manualOn ? num(el.manual) : undefined,
+        };
     }
 
-    function getSelectedCriteria() {
-        const checked = Array.from(document.querySelectorAll('input[type="checkbox"]:checked'))
-            .filter(el => el.id !== 'manual-crcl-toggle' && el.value && !el.id.startsWith('anti-'))
-            .map(el => el.value);
-        return checked;
+    const tickedColumns = () => [...filterBoxes].filter(([, b]) => b.checked).map(([c]) => c);
+
+    function save() {
+        const state = {
+            manual: el.manualToggle.checked,
+            gender: el.gender.value, age: el.age.value, weight: el.weight.value,
+            creatinine: el.creatinine.value, manualCrcl: el.manual.value, height: el.height.value,
+            dialysis: el.dialysis.value, filters: tickedColumns(), selected: [...selected],
+        };
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { /* private mode */ }
     }
 
-    async function updateUI() {
-        const crcl = calculateCrCl();
-        const dialysisStatus = dialysisSelect.value;
-        const crclDisplayBox = document.querySelector('.crcl-display');
-        const crclLabel = crclDisplayBox.querySelector('.label');
-        const crclUnit = crclDisplayBox.querySelector('.unit');
-
-        if (dialysisStatus !== 'none') {
-            crclDisplayBox.classList.add('dialysis-warning');
-            crclLabel.textContent = '透析狀態:';
-            crclDisplay.textContent = dialysisStatus;
-            crclUnit.textContent = '';
-        } else {
-            crclDisplayBox.classList.remove('dialysis-warning');
-            crclLabel.textContent = '預估 CrCl:';
-            crclDisplay.textContent = crcl || '--';
-            crclUnit.textContent = 'ml/min';
-        }
-
-        const criteria = getSelectedCriteria();
-
-        // Separate pathogen criteria from penetration site criteria
-        const penetrationSites = ['BBB', 'Bili', 'UTI'];
-        const pathogenCriteria = criteria.filter(c => !penetrationSites.includes(c));
-        const siteCriteria = criteria.filter(c => penetrationSites.includes(c));
-
-        // Use API for pathogen filtering
-        let results = await ApiClient.searchByCoverage(pathogenCriteria);
-
-        // Client-side filter for penetration sites (not in API search)
-        if (siteCriteria.length > 0) {
-            results = results.filter(ab => {
-                return siteCriteria.every(site => {
-                    // Check penetration_sites array from API response
-                    if (ab.penetration_sites && ab.penetration_sites.includes(site)) return true;
-                    // Fallback: check legacy data
-                    if (ab._legacy && ab._legacy.penetration && ab._legacy.penetration[site]) return true;
-                    return false;
-                });
-            });
-        }
-
-        filteredAntibiotics = results;
-        updateMultiselectOptions();
-        renderResults();
-        updateSummary(crcl, criteria);
-        updateCoveragePanel();
+    function restore() {
+        let s;
+        try { s = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); } catch { s = null; }
+        if (!s) return;
+        el.manualToggle.checked = !!s.manual;
+        if (['M', 'F'].includes(s.gender)) el.gender.value = s.gender;
+        el.age.value = s.age || '';
+        el.weight.value = s.weight || '';
+        el.creatinine.value = s.creatinine || '';
+        el.manual.value = s.manualCrcl || '';
+        el.height.value = s.height || '';
+        if ([...el.dialysis.options].some(o => o.value === s.dialysis)) el.dialysis.value = s.dialysis;
+        for (const col of s.filters || []) if (filterBoxes.has(col) && !filterBoxes.get(col).disabled) filterBoxes.get(col).checked = true;
+        for (const name of s.selected || []) if (DATA.drugs.some(d => d.name === name)) selected.add(name);
     }
 
-    function updateMultiselectOptions() {
-        multiselectOptions.innerHTML = '';
+    // ─── Rendering ───────────────────────────────────────────
 
-        // Update filter count badge and hint text
-        const filterCountBadge = document.getElementById('filter-count');
-        const selectorHint = document.querySelector('.selector-hint');
-        const criteria = getSelectedCriteria();
-        const penetrationSites = ['BBB', 'Bili', 'UTI'];
-        const pathogenCriteria = criteria.filter(c => !penetrationSites.includes(c));
+    function renderRenal(inputs, renal) {
+        el.wrapper.classList.toggle('manual-on', el.manualToggle.checked);
+        el.crclBox.classList.toggle('dialysis-warning', renal.isDialysis);
+        el.crclValue.textContent = renal.display || '--';
+        el.crclUnit.textContent = renal.isDialysis ? '' : 'ml/min';
+        const band = DATA.bands.find(b => b.column === renal.band);
+        el.bandChip.textContent = band && !renal.isDialysis ? band.label : '';
 
-        if (filterCountBadge) {
-            if (criteria.length > 0) {
-                filterCountBadge.textContent = `${filteredAntibiotics.length} 種`;
-                filterCountBadge.style.display = 'inline-block';
-            } else {
-                filterCountBadge.textContent = '';
-                filterCountBadge.style.display = 'none';
-            }
-        }
+        const warn = C.inputWarnings(inputs);
+        document.querySelectorAll('[data-warn]').forEach(g => g.classList.toggle('input-warning', !!warn[g.dataset.warn]));
+    }
 
-        if (selectorHint) {
-            if (pathogenCriteria.length > 0) {
-                selectorHint.childNodes[0].textContent = `符合 ${pathogenCriteria.join(', ')} 的抗生素（可多選）`;
-            } else {
-                selectorHint.childNodes[0].textContent = '從篩選結果中選擇要查看的抗生素（可多選）';
-            }
-        }
-
-        if (filteredAntibiotics.length === 0) {
-            multiselectOptions.innerHTML = '<div style="padding: 1rem; text-align: center; color: #64748b;">沒有符合條件的抗生素</div>';
-            selectedAntibiotics.clear();
-            updateSelectedCount();
+    function renderOptions() {
+        el.filterCount.textContent = tickedColumns().length ? `${listed.length}` : '';
+        const query = el.search.value.trim().toLowerCase();
+        el.msOptions.innerHTML = '';
+        if (listed.length === 0) {
+            el.msOptions.innerHTML = '<div class="multiselect-empty">沒有符合的抗生素</div>';
             return;
         }
-
-        // Remove selected antibiotics not in filtered list
-        const filteredNames = new Set(filteredAntibiotics.map(a => a.name));
-        for (const name of [...selectedAntibiotics]) {
-            if (!filteredNames.has(name)) {
-                selectedAntibiotics.delete(name);
+        let lastCategory = null;
+        for (const drug of listed) {
+            if (query && !drug.displayName.toLowerCase().includes(query)) continue;
+            if (drug.category !== lastCategory) {
+                const h = document.createElement('div');
+                h.className = `multiselect-group category-${cssFor(drug)}`;
+                h.textContent = drug.category;
+                el.msOptions.appendChild(h);
+                lastCategory = drug.category;
             }
+            const option = document.createElement('label');
+            option.className = `multiselect-option category-${cssFor(drug)}`;
+            option.classList.toggle('selected', selected.has(drug.name));
+            option.setAttribute('role', 'option');
+            const box = document.createElement('input');
+            box.type = 'checkbox';
+            box.checked = selected.has(drug.name);
+            box.addEventListener('change', () => {
+                if (box.checked) selected.add(drug.name); else selected.delete(drug.name);
+                update();
+            });
+            option.append(box, ' ' + drug.displayName);
+            el.msOptions.appendChild(option);
         }
-
-        // Sort by category
-        const sortedAntibiotics = [...filteredAntibiotics].sort((a, b) => {
-            const orderA = CATEGORY_ORDER[a.category] || 99;
-            const orderB = CATEGORY_ORDER[b.category] || 99;
-            return orderA - orderB;
-        });
-
-        sortedAntibiotics.forEach(anti => {
-            const cssClass = categoryToCssClass(anti.category);
-            const option = document.createElement('div');
-            option.className = `multiselect-option category-${cssClass}`;
-            if (selectedAntibiotics.has(anti.name)) {
-                option.classList.add('selected');
-            }
-
-            const checkbox = document.createElement('input');
-            checkbox.type = 'checkbox';
-            checkbox.id = `anti-select-${anti.name.replace(/\s+/g, '-')}`;
-            checkbox.checked = selectedAntibiotics.has(anti.name);
-
-            const label = document.createElement('label');
-            label.htmlFor = checkbox.id;
-            label.textContent = anti.name;
-
-            const toggleSelection = () => {
-                const isSelected = selectedAntibiotics.has(anti.name);
-                if (isSelected) {
-                    selectedAntibiotics.delete(anti.name);
-                } else {
-                    selectedAntibiotics.add(anti.name);
-                }
-                checkbox.checked = !isSelected;
-                option.classList.toggle('selected', !isSelected);
-                updateSelectedCount();
-                renderResults();
-                updateSummary(calculateCrCl(), getSelectedCriteria());
-                updateCoveragePanel();
-            };
-
-            option.addEventListener('click', (e) => {
-                if (e.target !== checkbox && e.target !== label) {
-                    toggleSelection();
-                }
-            });
-
-            checkbox.addEventListener('change', (e) => {
-                e.stopPropagation();
-                toggleSelection();
-            });
-
-            label.addEventListener('click', (e) => {
-                e.preventDefault();
-                e.stopPropagation();
-                toggleSelection();
-            });
-
-            option.appendChild(checkbox);
-            option.appendChild(label);
-            multiselectOptions.appendChild(option);
-        });
-
-        updateSelectedCount();
-        updateSelectAllBtnText();
     }
 
-    function updateSelectAllBtnText() {
-        const btn = document.getElementById('select-all-btn');
-        if (!btn) return;
-        const allSelected = filteredAntibiotics.length > 0 &&
-            filteredAntibiotics.every(a => selectedAntibiotics.has(a.name));
-        btn.textContent = allSelected ? '取消全選' : '全選';
+    function doseHtml(reg, renal) {
+        if (!renal.band) return '<span class="dose dose-empty">—</span>';
+        if (reg.missing === 'weightKg') return '<span class="dose dose-missing">需輸入體重</span>';
+        if (!reg.text) return '<span class="dose dose-empty">—</span>';
+        return `<span class="dose">${escapeHtml(reg.text)}</span>`;
     }
 
-    function updateSelectedCount() {
-        const count = selectedAntibiotics.size;
-        selectedCountSpan.textContent = count === 0 ? '尚未選擇' : `已選擇 ${count} 個抗生素`;
-        updateSelectAllBtnText();
-    }
+    function renderResults(inputs, renal) {
+        const shown = DATA.drugs.filter(d => selected.has(d.name));
+        el.selectedCount.textContent = shown.length ? `已選擇 ${shown.length} 個` : '尚未選擇';
+        el.heightGroup.hidden = !shown.some(d => d.name === 'Amikacin');
 
-    async function renderResults() {
-        const antibioticsToShow = selectedAntibiotics.size > 0
-            ? filteredAntibiotics.filter(anti => selectedAntibiotics.has(anti.name))
-            : [];
-
-        if (antibioticsToShow.length === 0) {
-            resultsArea.innerHTML = `
-                <div class="empty-state">
-                    ${selectedAntibiotics.size === 0
-                        ? '請從左側選單選擇要查看的抗生素'
-                        : '找不到符合條件的抗生素'}
-                </div>`;
+        if (shown.length === 0) {
+            el.results.innerHTML = '<div class="empty-state">選擇抗生素以顯示劑量</div>';
             return;
         }
+        const band = DATA.bands.find(b => b.column === renal.band);
+        const ctx = { sex: inputs.sex, weightKg: inputs.weightKg, heightCm: inputs.heightCm };
 
-        // Fetch full details for each selected antibiotic (regimens, notes, dialysis)
-        const detailedAntibiotics = await Promise.all(
-            antibioticsToShow.map(async (anti) => {
-                if (anti.regimens) return anti; // already has detail
-                if (anti.id && typeof ApiClient !== 'undefined') {
-                    try {
-                        const detail = await ApiClient.getAntibiotic(anti.id);
-                        if (detail) return { ...anti, ...detail };
-                    } catch {}
-                }
-                return anti;
-            })
-        );
-
-        const dialysisStatus = dialysisSelect.value;
-
-        resultsArea.innerHTML = detailedAntibiotics.map(anti => {
-            const cssClass = categoryToCssClass(anti.category);
-
-            // Get dosage and notes data
-            const legacy = anti._legacy;
-            const hasLegacy = !!legacy;
-
-            // Collect dialysis dosages from regimens if not at top level
-            const allDialysisDosages = anti.dialysis_dosages ||
-                (anti.regimens || []).flatMap(r => r.dialysis_dosages || []);
-
-            // Dosage section
-            let dosageHTML = '';
-            if (dialysisStatus === 'none') {
-                if (anti.regimens && anti.regimens.length > 0) {
-                    // API format: use regimens
-                    dosageHTML = _renderRegimens(anti.regimens);
-                } else if (hasLegacy && legacy.dosages && legacy.dosages.length > 0) {
-                    // Fallback: data.js format
-                    dosageHTML = `
-                        <div class="dosage-section">
-                            <h5>💊 建議劑量</h5>
-                            ${legacy.dosages.map(d => `
-                                <div class="dosage-item ${d.preferred ? 'preferred' : ''}">
-                                    <span class="indication">${d.indication}</span>
-                                    <span class="dose">${d.dose}</span>
-                                </div>
-                            `).join('')}
-                        </div>
-                    `;
-                }
-            }
-
-            // Dialysis section
-            let dialysisHTML = '';
-            if (dialysisStatus !== 'none') {
-                if (allDialysisDosages.length > 0) {
-                    // API format
-                    const matching = allDialysisDosages.filter(d => d.dialysis_type === dialysisStatus);
-                    if (matching.length > 0) {
-                        dialysisHTML = `
-                            <div class="dosage-section dialysis-dosage">
-                                <h5>💊 透析劑量 (${dialysisStatus})</h5>
-                                ${matching.map(d => `
-                                    <div class="dosage-item preferred">
-                                        <span class="indication">${d.dialysis_type}</span>
-                                        <span class="dose">${d.dose_text}</span>
-                                    </div>
-                                `).join('')}
-                            </div>
-                        `;
-                    }
-                } else if (hasLegacy && legacy.dialysisDosages && legacy.dialysisDosages[dialysisStatus]) {
-                    // Fallback: data.js format
-                    dialysisHTML = `
-                        <div class="dosage-section dialysis-dosage">
-                            <h5>💊 透析劑量 (${dialysisStatus})</h5>
-                            <div class="dosage-item preferred">
-                                <span class="indication">${dialysisStatus}</span>
-                                <span class="dose">${legacy.dialysisDosages[dialysisStatus]}</span>
-                            </div>
-                        </div>
-                    `;
-                }
-            }
-
-            // Notes/Comments section
-            let commentsHTML = '';
-            if (anti.notes && anti.notes.length > 0) {
-                // API format
-                commentsHTML = `
-                    <div class="comments-section">
-                        <h5>📋 重要備註</h5>
-                        ${anti.notes.map(n => `<p>${n.content}</p>`).join('')}
-                    </div>
-                `;
-            } else if (hasLegacy && legacy.comments) {
-                // Fallback: data.js format
-                commentsHTML = `
-                    <div class="comments-section">
-                        <h5>📋 重要備註</h5>
-                        <p>${legacy.comments}</p>
-                    </div>
-                `;
-            }
-
+        el.results.innerHTML = shown.map(drug => {
+            const regs = C.regimens(drug, renal.band, ctx);
+            const notes = C.drugNotes(drug);
+            const rows = regs.map(r => `
+                <div class="dosage-item">
+                    <span class="indication">${escapeHtml(r.route || '')}</span>
+                    ${doseHtml(r, renal)}
+                </div>`).join('');
+            const caution = notes.caution ? `
+                <div class="comments-section caution">
+                    <h5>CAUTION!!</h5>
+                    <p>${escapeHtml(notes.caution.trim())}</p>
+                </div>` : '';
+            const textNote = notes.textNote ? `
+                <div class="comments-section">
+                    <h5>文字備註產生器</h5>
+                    <p>${escapeHtml(String(notes.textNote).trim())}</p>
+                </div>` : '';
             return `
-                <div class="anti-card category-${cssClass}">
-                    <h4>${anti.name}</h4>
-                    ${dosageHTML}
-                    ${dialysisHTML}
-                    ${commentsHTML}
-                </div>
-            `;
+                <article class="anti-card category-${cssFor(drug)}">
+                    <h4>${escapeHtml(drug.displayName)}</h4>
+                    <div class="dosage-section">
+                        <h5>${band ? escapeHtml(band.label) : '請輸入 CrCl 所需資料'}</h5>
+                        ${rows}
+                    </div>
+                    ${caution}
+                    ${textNote}
+                </article>`;
         }).join('');
     }
 
-    /**
-     * Render regimens from API format with structured dosage display.
-     */
-    function _renderRegimens(regimens) {
-        if (!regimens || regimens.length === 0) return '';
-
-        const items = regimens.map(r => {
-            const doseTexts = (r.dosage_values || []).map(dv => dv.dose_text).join(', ');
-            const routeLabel = r.route || '';
-            const indication = r.indication || '';
-            const displayIndication = [routeLabel, indication].filter(Boolean).join(' - ');
-
-            return `
-                <div class="dosage-item ${r.is_preferred ? 'preferred' : ''}">
-                    <span class="indication">${displayIndication}</span>
-                    <span class="dose">${doseTexts || 'No data'}</span>
-                </div>
-            `;
-        }).join('');
-
-        return `
-            <div class="dosage-section">
-                <h5>💊 建議劑量</h5>
-                ${items}
-            </div>
-        `;
-    }
-
-    function updateSummary(crcl, criteria) {
-        if (!summaryText) return;
-
-        let text = `[Anti Calculator Summary]\n`;
-        const manualOn = manualToggle && manualToggle.checked;
-        text += `Patient: CrCl ${crcl || 'N/A'} ml/min${manualOn ? ' (manual)' : ''}\n`;
-
-        if (criteria.length > 0) {
-            text += `Spectrum/Criteria: ${criteria.join(', ')}\n`;
-        }
-
-        text += `Filtered antibiotics: ${filteredAntibiotics.length}\n`;
-        text += `Selected for display: ${selectedAntibiotics.size}`;
-        if (ApiClient.isBackendAvailable) {
-            text += `\n[API mode]`;
-        }
-
-        summaryText.textContent = text;
-    }
-
-    function updateCoveragePanel() {
-        const coveredContainer = document.getElementById('covered-pathogens');
-        const uncoveredContainer = document.getElementById('uncovered-pathogens');
-
-        if (!coveredContainer || !uncoveredContainer) return;
-
-        // Get selected antibiotic objects
-        const selectedAntiList = filteredAntibiotics.filter(a => selectedAntibiotics.has(a.name));
-
-        if (selectedAntiList.length === 0) {
-            coveredContainer.innerHTML = '<p class="empty-hint">尚未選擇抗生素</p>';
-            uncoveredContainer.innerHTML = '<p class="empty-hint">尚未選擇抗生素</p>';
-            updateMobileCoverageSummary([], []);
+    function renderCoverage() {
+        const shown = DATA.drugs.filter(d => selected.has(d.name));
+        const pathogenFilters = DATA.filters.filter(f => f.group !== 'penetration');
+        if (shown.length === 0) {
+            el.covered.innerHTML = el.uncovered.innerHTML = '<p class="empty-hint">—</p>';
+            el.mobileSummary.style.display = 'none';
             return;
         }
-
-        // Determine relevant pathogens based on user's criteria
-        const criteria = getSelectedCriteria();
-        const penetrationSites = ['BBB', 'Bili', 'UTI'];
-        const pathogenCriteria = criteria.filter(c => !penetrationSites.includes(c));
-
-        // Only show pathogens the user selected; if none selected, show all
-        const relevantPathogens = pathogenCriteria.length > 0
-            ? new Set(pathogenCriteria.filter(c => ALL_PATHOGENS[c]))
-            : new Set(Object.keys(ALL_PATHOGENS));
-
-        // Calculate coverage using API data format
-        const coverageMap = {};
-        for (const pathogenKey of relevantPathogens) {
-            coverageMap[pathogenKey] = { covered: false, level: '' };
-        }
-
-        // Track bonus coverage (pathogens not in criteria but covered by selected antibiotics)
-        const bonusCoverage = {};
-
-        for (const anti of selectedAntiList) {
-            // API format: covered_pathogens is an array of codes
-            if (anti.covered_pathogens) {
-                for (const code of anti.covered_pathogens) {
-                    if (coverageMap[code] !== undefined) {
-                        coverageMap[code] = { covered: true, level: 'v' };
-                    } else if (pathogenCriteria.length > 0 && ALL_PATHOGENS[code] && !relevantPathogens.has(code)) {
-                        bonusCoverage[code] = { covered: true, level: 'v' };
-                    }
-                }
-            }
-
-            // Fallback: also check legacy coverage/resistance for detail levels
-            if (anti._legacy) {
-                const legacy = anti._legacy;
-                if (legacy.coverage) {
-                    for (const [pathogen, level] of Object.entries(legacy.coverage)) {
-                        if (level && level !== '') {
-                            if (coverageMap[pathogen] !== undefined) {
-                                coverageMap[pathogen] = { covered: true, level };
-                            } else if (pathogenCriteria.length > 0 && ALL_PATHOGENS[pathogen] && !relevantPathogens.has(pathogen)) {
-                                bonusCoverage[pathogen] = { covered: true, level };
-                            }
-                        }
-                    }
-                }
-                if (legacy.resistance) {
-                    for (const [pathogen, level] of Object.entries(legacy.resistance)) {
-                        if (level && level !== '') {
-                            if (coverageMap[pathogen] !== undefined) {
-                                coverageMap[pathogen] = { covered: true, level };
-                            } else if (pathogenCriteria.length > 0 && ALL_PATHOGENS[pathogen] && !relevantPathogens.has(pathogen)) {
-                                bonusCoverage[pathogen] = { covered: true, level };
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
-        // Separate into covered and uncovered (from relevant pathogens only)
-        const covered = [];
-        const uncovered = [];
-
-        for (const key of relevantPathogens) {
-            const displayName = ALL_PATHOGENS[key];
-            if (coverageMap[key] && coverageMap[key].covered) {
-                covered.push({ key, displayName, level: coverageMap[key].level });
-            } else {
-                uncovered.push({ key, displayName });
-            }
-        }
-
-        // Add bonus coverage items
-        for (const [key, info] of Object.entries(bonusCoverage)) {
-            covered.push({ key, displayName: ALL_PATHOGENS[key], level: info.level, bonus: true });
-        }
-
-        if (covered.length > 0) {
-            coveredContainer.innerHTML = covered.map(p => `
-                <span class="pathogen-tag covered${p.bonus ? ' bonus' : ''}">
-                    ${p.displayName}
-                    ${p.level && p.level !== 'v' ? `<span class="coverage-level">${p.level}</span>` : ''}
-                    ${p.bonus ? '<span class="coverage-level">bonus</span>' : ''}
-                </span>
-            `).join('');
-        } else {
-            coveredContainer.innerHTML = '<p class="empty-hint">無覆蓋病原菌</p>';
-        }
-
-        if (uncovered.length > 0) {
-            uncoveredContainer.innerHTML = uncovered.map(p => `
-                <span class="pathogen-tag uncovered">${p.displayName}</span>
-            `).join('');
-        } else {
-            uncoveredContainer.innerHTML = '<p class="empty-hint">已覆蓋所有病原菌</p>';
-        }
-
-        updateMobileCoverageSummary(covered, uncovered);
+        const res = C.coverage(DATA.drugs, shown, pathogenFilters);
+        const tag = (f, cls) => `<span class="pathogen-tag ${cls}">${escapeHtml(f.label)}${f.level && f.level !== 'v' ? `<span class="coverage-level">${escapeHtml(f.level)}</span>` : ''}</span>`;
+        el.covered.innerHTML = res.covered.map(f => tag(f, 'covered')).join('') || '<p class="empty-hint">—</p>';
+        el.uncovered.innerHTML = res.uncovered.map(f => tag(f, 'uncovered')).join('') || '<p class="empty-hint">—</p>';
+        el.mobileSummary.style.display = '';
+        el.mobileCovered.innerHTML = res.covered.map(f => tag(f, 'covered')).join('');
+        el.mobileUncovered.innerHTML = res.uncovered.map(f => tag(f, 'uncovered')).join('');
     }
 
-    function updateMobileCoverageSummary(covered, uncovered) {
-        const container = document.getElementById('mobile-coverage-summary');
-        const coveredEl = document.getElementById('mobile-covered');
-        const uncoveredEl = document.getElementById('mobile-uncovered');
-        if (!container || !coveredEl || !uncoveredEl) return;
+    function update() {
+        const inputs = readInputs();
+        const renal = C.renalStatus(inputs);
+        listed = C.filterDrugs(DATA.drugs, tickedColumns());
+        const listedNames = new Set(listed.map(d => d.name));
+        for (const name of [...selected]) if (!listedNames.has(name)) selected.delete(name);
 
-        if (covered.length === 0 && uncovered.length === 0) {
-            container.style.display = 'none';
-            return;
-        }
-
-        container.style.display = '';
-        coveredEl.innerHTML = covered.map(p =>
-            `<span class="pathogen-tag covered">${p.displayName}</span>`
-        ).join('');
-        uncoveredEl.innerHTML = uncovered.map(p =>
-            `<span class="pathogen-tag uncovered">${p.displayName}</span>`
-        ).join('');
+        renderRenal(inputs, renal);
+        renderOptions();
+        renderResults(inputs, renal);
+        renderCoverage();
+        el.selectAll.textContent = listed.length && listed.every(d => selected.has(d.name)) ? '取消全選' : '全選';
+        save();
     }
 
-    // ─── Collapsible sections ────────────────────────────────
+    // ─── Events ──────────────────────────────────────────────
+
+    [el.gender, el.dialysis].forEach(i => i.addEventListener('change', update));
+    [el.age, el.weight, el.creatinine, el.manual, el.height].forEach(i => i.addEventListener('input', update));
+    el.manualToggle.addEventListener('change', () => {
+        update();
+        if (el.manualToggle.checked) el.manual.focus();
+    });
+
+    el.search.addEventListener('input', renderOptions);
+
+    el.selectAll.addEventListener('click', () => {
+        const all = listed.every(d => selected.has(d.name));
+        listed.forEach(d => (all ? selected.delete(d.name) : selected.add(d.name)));
+        update();
+    });
+
+    const toggleDropdown = (open) => {
+        const show = open === undefined ? el.msDropdown.style.display !== 'block' : open;
+        el.msDropdown.style.display = show ? 'block' : 'none';
+        el.msHeader.setAttribute('aria-expanded', String(show));
+        if (show) {
+            const rect = el.msDropdown.getBoundingClientRect();
+            el.msDropdown.style.maxHeight = Math.max(200, window.innerHeight - rect.top - 16) + 'px';
+            el.search.focus();
+        }
+    };
+    el.msHeader.addEventListener('click', () => toggleDropdown());
+    el.msHeader.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleDropdown(); }
+        if (e.key === 'Escape') toggleDropdown(false);
+    });
+    document.addEventListener('click', (e) => { if (!el.multiselect.contains(e.target)) toggleDropdown(false); });
+
+    el.reset.addEventListener('click', () => {
+        el.manualToggle.checked = false;
+        el.gender.value = 'M';
+        [el.age, el.weight, el.creatinine, el.manual, el.height, el.search].forEach(i => { i.value = ''; });
+        el.dialysis.value = C.DIALYSIS.NONE;
+        filterBoxes.forEach(b => { b.checked = false; });
+        selected.clear();
+        update();
+    });
 
     document.querySelectorAll('.collapsible .section-header').forEach(header => {
-        const toggleCollapse = () => {
+        const toggle = () => {
             const section = header.closest('.collapsible');
             section.classList.toggle('collapsed');
-            const isExpanded = !section.classList.contains('collapsed');
-            header.setAttribute('aria-expanded', String(isExpanded));
+            header.setAttribute('aria-expanded', String(!section.classList.contains('collapsed')));
         };
-        header.addEventListener('click', toggleCollapse);
+        header.addEventListener('click', toggle);
         header.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                toggleCollapse();
-            }
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
         });
     });
 
-    // ─── Initial render ──────────────────────────────────────
-    updateUI();
-});
+    el.dataVersion.textContent = DATA.source.exportedAt;
+    restore();
+    update();
+})();

@@ -3,6 +3,24 @@
 這個計算機會根據多重過濾條件，提供建議的抗生素施打劑量及建議。
 [原始資料參考表單](https://docs.google.com/spreadsheets/d/1EuLjXpxsH09rv67WEvhjbKCvarg31_GrjJXeJnY4Ok0/edit?gid=1812450353#gid=1812450353)
 
+## 計算機的結構
+
+計算機是純前端頁面，不需要後端就能使用：
+
+- `calc.js`：Sheet 的計算邏輯（CrCl、腎功能區間、篩選、體重劑量公式），每條規則都註明來自哪一格。
+- `data.js`：由 Sheet 的「資料區」自動產生，不要手動修改。
+- `script.js`：頁面互動。
+- 邏輯說明與 Sheet 待確認事項：[docs/sheet-logic.md](docs/sheet-logic.md)
+
+### 更新資料
+
+1. 改 Google Sheet。
+2. 用 Sheets API 匯出「資料區」`A1:BF240`（`includeGridData=true`，欄位 `userEnteredValue,formattedValue`），存成 `tools/sheet-export/data-area.json`。
+3. `node tools/build-data.js`
+4. `node --test tests/*.test.js`：測試會把每一格劑量和 Sheet 自己算出的值比對。
+
+`backend/` 與 `admin.html` 目前不供計算機使用，資料也還是 2024 年的舊版。
+
 ## 基本使用流程
 
 - 提供計算CrCl值所需的基本資訊(或是直接提供CrCl)

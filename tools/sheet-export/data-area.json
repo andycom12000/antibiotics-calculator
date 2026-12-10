@@ -1,0 +1,11986 @@
+{
+"sheet": "資料區",
+"spreadsheetId": "1EuLjXpxsH09rv67WEvhjbKCvarg31_GrjJXeJnY4Ok0",
+"range": "A1:BF240",
+"exportedAt": "2026-12-10",
+"inputsAtExport": {
+"gender": "M",
+"age": 65,
+"weightKg": 60,
+"creatinine": 5,
+"dialysis": "Not under dialysis",
+"heightCm": null
+},
+"rowData": [
+{
+"values": [
+{},
+{
+"formattedValue": "Made by TPECH/DZP53 ©2024",
+"userEnteredValue": {
+"stringValue": "Made by TPECH/DZP53 ©2024"
+}
+},
+{},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$10"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$11"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$12"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$13"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$14"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$15"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$16"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$17"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$18"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$19"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$20"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$A$21"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$10"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$11"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$12"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$13"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$14"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$17"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$18"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$19"
+}
+},
+{
+"formattedValue": "FALSE",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$21"
+}
+},
+{},
+{
+"formattedValue": "75.98%",
+"userEnteredValue": {
+"formulaValue": "=COUNTA($AB$4:$AO$522)/13 / COUNTA($AA$4:$AA$522)"
+}
+},
+{
+"formattedValue": "Ref: 熱病",
+"userEnteredValue": {
+"stringValue": "Ref: 熱病"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Toxicity",
+"userEnteredValue": {
+"stringValue": "Toxicity"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "CrCl",
+"userEnteredValue": {
+"stringValue": "CrCl"
+}
+},
+{
+"formattedValue": "12.50",
+"userEnteredValue": {
+"formulaValue": "='操作區'!$C$2"
+}
+},
+{
+"formattedValue": "10~15",
+"userEnteredValue": {
+"formulaValue": "=SWITCH(TRUE, $B$2<5, $AB$2, AND($B$2>=5, $B$2<10), $AC$2, AND($B$2 <15, $B$2 >=10),$AD$2, AND($B$2 <20, $B$2 >=15),$AE$2, AND($B$2 <25, $B$2 >=20),$AF$2,AND($B$2 <30, $B$2 >=25),$AG$2,AND($B$2 <40, $B$2 >=30),$AH$2,AND($B$2 <50, $B$2 >=40),$AI$2,AND($B$2 <60, $B$2 >=50), $AJ$2,  AND($B$2 <90, $B$2 >=60), $AL$2, AND($B$2 >= 90, '操作區'!$C$7 =\"Not under dialysis\"), $AM$2,'操作區'!$C$7 = \"H/D\",$AN$2, '操作區'!$C$7 = \"CRRT\",$AO$2)"
+}
+},
+{
+"formattedValue": "Strep.",
+"userEnteredValue": {
+"stringValue": "Strep."
+}
+},
+{
+"formattedValue": "MSSA",
+"userEnteredValue": {
+"stringValue": "MSSA"
+}
+},
+{
+"formattedValue": "E.fc.",
+"userEnteredValue": {
+"stringValue": "E.fc."
+}
+},
+{
+"formattedValue": "E.fm.",
+"userEnteredValue": {
+"stringValue": "E.fm."
+}
+},
+{
+"formattedValue": "GNB",
+"userEnteredValue": {
+"stringValue": "GNB"
+}
+},
+{
+"formattedValue": "En.bac",
+"userEnteredValue": {
+"stringValue": "En.bac"
+}
+},
+{
+"formattedValue": "PsA.",
+"userEnteredValue": {
+"stringValue": "PsA."
+}
+},
+{
+"formattedValue": "A.b.",
+"userEnteredValue": {
+"stringValue": "A.b."
+}
+},
+{
+"formattedValue": "Anae.",
+"userEnteredValue": {
+"stringValue": "Anae."
+}
+},
+{
+"formattedValue": "Atyp.",
+"userEnteredValue": {
+"stringValue": "Atyp."
+}
+},
+{
+"formattedValue": "Stenotrophomonas m.",
+"userEnteredValue": {
+"stringValue": "Stenotrophomonas m."
+}
+},
+{
+"formattedValue": "Candida glabrata",
+"userEnteredValue": {
+"stringValue": "Candida glabrata"
+}
+},
+{
+"formattedValue": "MRSA",
+"userEnteredValue": {
+"stringValue": "MRSA"
+}
+},
+{
+"formattedValue": "ESBL",
+"userEnteredValue": {
+"stringValue": "ESBL"
+}
+},
+{
+"formattedValue": "VRE",
+"userEnteredValue": {
+"stringValue": "VRE"
+}
+},
+{
+"formattedValue": "MDRAB",
+"userEnteredValue": {
+"stringValue": "MDRAB"
+}
+},
+{
+"formattedValue": "CRKP",
+"userEnteredValue": {
+"stringValue": "CRKP"
+}
+},
+{
+"formattedValue": "過BBB",
+"userEnteredValue": {
+"stringValue": "過BBB"
+}
+},
+{
+"formattedValue": "攝護腺炎/附睾炎Prostatitis/Epididymo-orchitis",
+"userEnteredValue": {
+"stringValue": "攝護腺炎/附睾炎Prostatitis/Epididymo-orchitis"
+}
+},
+{
+"formattedValue": "眼內炎 Endophthalmitis",
+"userEnteredValue": {
+"stringValue": "眼內炎 Endophthalmitis"
+}
+},
+{},
+{},
+{
+"formattedValue": "劑型",
+"userEnteredValue": {
+"stringValue": "劑型"
+}
+},
+{},
+{
+"formattedValue": "<5",
+"userEnteredValue": {
+"stringValue": "<5"
+}
+},
+{
+"formattedValue": "5~10",
+"userEnteredValue": {
+"stringValue": "5~10"
+}
+},
+{
+"formattedValue": "10~15",
+"userEnteredValue": {
+"stringValue": "10~15"
+}
+},
+{
+"formattedValue": "15~20",
+"userEnteredValue": {
+"stringValue": "15~20"
+}
+},
+{
+"formattedValue": "20~25",
+"userEnteredValue": {
+"stringValue": "20~25"
+}
+},
+{
+"formattedValue": "25~30",
+"userEnteredValue": {
+"stringValue": "25~30"
+}
+},
+{
+"formattedValue": "30~40",
+"userEnteredValue": {
+"stringValue": "30~40"
+}
+},
+{
+"formattedValue": "40~50",
+"userEnteredValue": {
+"stringValue": "40~50"
+}
+},
+{
+"formattedValue": "50~60",
+"userEnteredValue": {
+"stringValue": "50~60"
+}
+},
+{
+"formattedValue": "60~80",
+"userEnteredValue": {
+"stringValue": "60~80"
+}
+},
+{
+"formattedValue": "80~90",
+"userEnteredValue": {
+"stringValue": "80~90"
+}
+},
+{
+"formattedValue": "Normal Renal Function",
+"userEnteredValue": {
+"stringValue": "Normal Renal Function"
+}
+},
+{
+"formattedValue": "H/D; AD=After Dialysis",
+"userEnteredValue": {
+"stringValue": "H/D; AD=After Dialysis"
+}
+},
+{
+"formattedValue": "CRRT",
+"userEnteredValue": {
+"stringValue": "CRRT"
+}
+},
+{
+"formattedValue": "OTHER",
+"userEnteredValue": {
+"stringValue": "OTHER"
+}
+},
+{
+"formattedValue": "文字備註產生器",
+"userEnteredValue": {
+"stringValue": "文字備註產生器"
+}
+},
+{
+"formattedValue": "General",
+"userEnteredValue": {
+"stringValue": "General"
+}
+},
+{
+"formattedValue": "Renal ",
+"userEnteredValue": {
+"stringValue": "Renal "
+}
+},
+{
+"formattedValue": "Hepatic ",
+"userEnteredValue": {
+"stringValue": "Hepatic "
+}
+},
+{
+"formattedValue": "Cardiac",
+"userEnteredValue": {
+"stringValue": "Cardiac"
+}
+},
+{
+"formattedValue": "Neurologic ",
+"userEnteredValue": {
+"stringValue": "Neurologic "
+}
+},
+{
+"formattedValue": "Muscleskelecton",
+"userEnteredValue": {
+"stringValue": "Muscleskelecton"
+}
+},
+{
+"formattedValue": "GI ",
+"userEnteredValue": {
+"stringValue": "GI "
+}
+},
+{
+"formattedValue": "Skin ",
+"userEnteredValue": {
+"stringValue": "Skin "
+}
+},
+{
+"formattedValue": "OBGYN",
+"userEnteredValue": {
+"stringValue": "OBGYN"
+}
+},
+{
+"formattedValue": "Hematologic",
+"userEnteredValue": {
+"stringValue": "Hematologic"
+}
+},
+{
+"formattedValue": "Endocrine",
+"userEnteredValue": {
+"stringValue": "Endocrine"
+}
+}
+]
+},
+{},
+{
+"values": [
+{
+"formattedValue": "Baktar (TMP/SMX)(Dose base on TMP)",
+"userEnteredValue": {
+"stringValue": "Baktar (TMP/SMX)(Dose base on TMP)"
+}
+},
+{
+"formattedValue": "Oxacillin",
+"userEnteredValue": {
+"formulaValue": "=IF('操作區'!$B$8=True, ARRAYFORMULA($C$4:$C$220), FILTER($AA$4:$AA$229, IF($D$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$D$4:$D$229<>\"\"), IF($E$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$E$4:$E$229<>\"\"), IF($F$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$F$4:$F$229<>\"\"), IF($G$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$G$4:$G$229<>\"\"), IF($H$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$H$4:$H$229<>\"\"), IF($I$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$I$4:$I$229<>\"\"), IF($J$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$J$4:$J$229<>\"\"), IF($K$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$K$4:$K$229<>\"\"), IF($L$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$L$4:$L$229<>\"\"), IF($M$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$M$4:$M$229<>\"\"), IF($N$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$N$4:$N$229<>\"\"), IF($O$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$O$4:$O$229<>\"\"), IF($P$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$P$4:$P$229<>\"\"), IF($Q$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$Q$4:$Q$229<>\"\"), IF($R$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$R$4:$R$229<>\"\"), IF($S$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$S$4:$S$229<>\"\"), IF($T$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$T$4:$T$229<>\"\"), IF($U$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$U$4:$U$229<>\"\"), IF($V$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$V$4:$V$229<>\"\"), IF($W$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$W$4:$W$229<>\"\"), IF($X$1=False, $AA$4:$AA$229=$AA$4:$AA$229,$X$4:$X$229<>\"\")))"
+}
+},
+{
+"formattedValue": "2123",
+"userEnteredValue": {
+"numberValue": 2123
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Penicillins",
+"userEnteredValue": {
+"stringValue": "Penicillins"
+}
+},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Oxacillin",
+"userEnteredValue": {
+"stringValue": "Oxacillin"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "2g Q4H",
+"userEnteredValue": {
+"stringValue": "2g Q4H"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ampicillin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Ampicillin",
+"userEnteredValue": {
+"stringValue": "Ampicillin"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q6H~Q8H",
+"userEnteredValue": {
+"stringValue": "1~2g Q6H~Q8H"
+}
+},
+{
+"formattedValue": "1~2g Q6H~Q8H",
+"userEnteredValue": {
+"stringValue": "1~2g Q6H~Q8H"
+}
+},
+{
+"formattedValue": "1~2g Q4H~Q6H",
+"userEnteredValue": {
+"stringValue": "1~2g Q4H~Q6H"
+}
+},
+{
+"formattedValue": "1~2g Q4H~Q6H",
+"userEnteredValue": {
+"stringValue": "1~2g Q4H~Q6H"
+}
+},
+{
+"formattedValue": "1~2g Q4H~Q6H",
+"userEnteredValue": {
+"stringValue": "1~2g Q4H~Q6H"
+}
+},
+{
+"formattedValue": "1~2g IV Q4H~Q6H; 250~500mg PO Q6H",
+"userEnteredValue": {
+"stringValue": "1~2g IV Q4H~Q6H; 250~500mg PO Q6H"
+}
+},
+{
+"formattedValue": "1~2g Q12H; one of the dialysis day doses AD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H; one of the dialysis day doses AD"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "Can used for Listeria meningitis",
+"userEnteredValue": {
+"stringValue": "Can used for Listeria meningitis"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "BMI",
+"userEnteredValue": {
+"stringValue": "BMI"
+}
+},
+{
+"formattedValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)",
+"userEnteredValue": {
+"stringValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "1.5~3g QD",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g QD\""
+}
+},
+{
+"formattedValue": "1.5~3g QD",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g QD\""
+}
+},
+{
+"formattedValue": "1.5~3g Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q12H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q12H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q12H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q6H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q6H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q6H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q6H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q6H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q6H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q6H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q6H\""
+}
+},
+{
+"formattedValue": "1.5~3g Q6H",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q6H\""
+}
+},
+{
+"formattedValue": "3g Q6H; > 30 min",
+"userEnteredValue": {
+"formulaValue": "=\"3g Q6H; > 30 min\""
+}
+},
+{
+"formattedValue": "1.5~3g QD, AD",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g QD, AD\""
+}
+},
+{
+"formattedValue": "1.5~3g Q8H~Q12H, AD",
+"userEnteredValue": {
+"formulaValue": "=\"1.5~3g Q8H~Q12H, AD\""
+}
+},
+{
+"formattedValue": "Combination therapy of VAP: 9g > 4hrs and repeat Q8H",
+"userEnteredValue": {
+"stringValue": "Combination therapy of VAP: 9g > 4hrs and repeat Q8H"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "20",
+"userEnteredValue": {
+"formulaValue": "= IF(AND('操作區'!$G$3=\"Amikacin\", '操作區'!G4<>\"\"), '操作區'!$C$5/('操作區'!$G$4/100)^2,20)"
+}
+},
+{
+"formattedValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (High dose for combined treatment of CRAB)",
+"userEnteredValue": {
+"stringValue": "IV (High dose for combined treatment of CRAB)"
+}
+},
+{
+"formattedValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)",
+"userEnteredValue": {
+"stringValue": "Unasyn = Amsulber (Ampicillin + Sulbactam)"
+}
+},
+{
+"formattedValue": "6g Q12H",
+"userEnteredValue": {
+"stringValue": "6g Q12H"
+}
+},
+{
+"formattedValue": "6g Q12H",
+"userEnteredValue": {
+"stringValue": "6g Q12H"
+}
+},
+{
+"formattedValue": "6g Q12H",
+"userEnteredValue": {
+"stringValue": "6g Q12H"
+}
+},
+{
+"formattedValue": "6g Q12H",
+"userEnteredValue": {
+"stringValue": "6g Q12H"
+}
+},
+{
+"formattedValue": "6g Q8H",
+"userEnteredValue": {
+"stringValue": "6g Q8H"
+}
+},
+{
+"formattedValue": "6g Q8H",
+"userEnteredValue": {
+"stringValue": "6g Q8H"
+}
+},
+{
+"formattedValue": "6g Q8H",
+"userEnteredValue": {
+"stringValue": "6g Q8H"
+}
+},
+{
+"formattedValue": "6g Q8H",
+"userEnteredValue": {
+"stringValue": "6g Q8H"
+}
+},
+{
+"formattedValue": "9g Q8H",
+"userEnteredValue": {
+"stringValue": "9g Q8H"
+}
+},
+{
+"formattedValue": "9g Q8H",
+"userEnteredValue": {
+"stringValue": "9g Q8H"
+}
+},
+{
+"formattedValue": "9g Q8H",
+"userEnteredValue": {
+"stringValue": "9g Q8H"
+}
+},
+{
+"formattedValue": "9g Q8H",
+"userEnteredValue": {
+"stringValue": "9g Q8H"
+}
+},
+{
+"formattedValue": "6g Q12H",
+"userEnteredValue": {
+"stringValue": "6g Q12H"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "Ideal BW",
+"userEnteredValue": {
+"stringValue": "Ideal BW"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO (500/125)",
+"userEnteredValue": {
+"stringValue": "PO (500/125)"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin",
+"userEnteredValue": {
+"stringValue": "Amox-Clav/Curam/Augmentin"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox QD"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox QD"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "500/125mg Q8H",
+"userEnteredValue": {
+"stringValue": "500/125mg Q8H"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD; extra dose AD",
+"userEnteredValue": {
+"formulaValue": "=\"250~500mg Amox QD; extra dose AD\""
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Hepatotoxicity ",
+"userEnteredValue": {
+"stringValue": "Hepatotoxicity "
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Rash (with EBV)",
+"userEnteredValue": {
+"stringValue": "Rash (with EBV)"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, thrombocytopenia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, thrombocytopenia"
+}
+}
+]
+},
+{
+"values": [
+{
+"userEnteredValue": {
+"formulaValue": "= IF('操作區'!$G$3=\"Amikacin\", SWITCH('操作區'!$C$3=\"M\", 0.7*('操作區'!$G$4-80),'操作區'!$C$3=\"F\",0.6*('操作區'!$G$4-70)),\"\")"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO (875/125)",
+"userEnteredValue": {
+"stringValue": "PO (875/125)"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin",
+"userEnteredValue": {
+"stringValue": "Amox-Clav/Curam/Augmentin"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox QD"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox QD"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "875/125mg Q12H",
+"userEnteredValue": {
+"stringValue": "875/125mg Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Amox QD; extra dose AD",
+"userEnteredValue": {
+"stringValue": "250~500mg Amox QD; extra dose AD"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Hepatotoxicity ",
+"userEnteredValue": {
+"stringValue": "Hepatotoxicity "
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Rash (with EBV)",
+"userEnteredValue": {
+"stringValue": "Rash (with EBV)"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, thrombocytopenia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, thrombocytopenia"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "Adjusted BW",
+"userEnteredValue": {
+"stringValue": "Adjusted BW"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (1000/200)",
+"userEnteredValue": {
+"stringValue": "IV (1000/200)"
+}
+},
+{
+"formattedValue": "Amox-Clav/Curam/Augmentin",
+"userEnteredValue": {
+"stringValue": "Amox-Clav/Curam/Augmentin"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg QD",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg QD"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg QD",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg QD"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg Q12H",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg Q12H"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg Q12H",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg Q12H"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg Q12H",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg Q12H"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg Q12H",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg Q12H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg Q8H",
+"userEnteredValue": {
+"stringValue": "1000/200mg Q8H"
+}
+},
+{
+"formattedValue": "1000/200mg x1, then 500/100mg QD (+ extra dose AD)",
+"userEnteredValue": {
+"stringValue": "1000/200mg x1, then 500/100mg QD (+ extra dose AD)"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Hepatotoxicity ",
+"userEnteredValue": {
+"stringValue": "Hepatotoxicity "
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Rash (with EBV)",
+"userEnteredValue": {
+"stringValue": "Rash (with EBV)"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, thrombocytopenia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, thrombocytopenia"
+}
+}
+]
+},
+{
+"values": [
+{
+"formattedValue": "24",
+"userEnteredValue": {
+"formulaValue": "=$A$9+0.4*('操作區'!$C$5-$A$9)"
+}
+},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV ",
+"userEnteredValue": {
+"stringValue": "IV "
+}
+},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)",
+"userEnteredValue": {
+"stringValue": "Tazocin (Piperacillin + Tazobactam)"
+}
+},
+{
+"formattedValue": "2.25g Q8H",
+"userEnteredValue": {
+"stringValue": "2.25g Q8H"
+}
+},
+{
+"formattedValue": "2.25g Q8H",
+"userEnteredValue": {
+"stringValue": "2.25g Q8H"
+}
+},
+{
+"formattedValue": "2.25g Q8H",
+"userEnteredValue": {
+"stringValue": "2.25g Q8H"
+}
+},
+{
+"formattedValue": "2.25g Q8H",
+"userEnteredValue": {
+"stringValue": "2.25g Q8H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q12H; Extra 0.75g AD",
+"userEnteredValue": {
+"stringValue": "2.25g Q12H; Extra 0.75g AD"
+}
+},
+{
+"formattedValue": "3.375g~4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g~4.5g Q6H"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Nosocomial pneumonia)",
+"userEnteredValue": {
+"stringValue": "IV (Nosocomial pneumonia)"
+}
+},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)",
+"userEnteredValue": {
+"stringValue": "Tazocin (Piperacillin + Tazobactam)"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q6H",
+"userEnteredValue": {
+"stringValue": "2.25g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "3.375g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g Q6H"
+}
+},
+{
+"formattedValue": "4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "4.5g Q6H"
+}
+},
+{
+"formattedValue": "4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "4.5g Q6H"
+}
+},
+{
+"formattedValue": "4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "4.5g Q6H"
+}
+},
+{
+"formattedValue": "4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "4.5g Q6H"
+}
+},
+{
+"formattedValue": "4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "4.5g Q6H"
+}
+},
+{
+"formattedValue": "2.25g Q8H; Extra 0.75g AD",
+"userEnteredValue": {
+"stringValue": "2.25g Q8H; Extra 0.75g AD"
+}
+},
+{
+"formattedValue": "3.375g~4.5g Q6H",
+"userEnteredValue": {
+"stringValue": "3.375g~4.5g Q6H"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Extended infusion)",
+"userEnteredValue": {
+"stringValue": "IV (Extended infusion)"
+}
+},
+{
+"formattedValue": "Tazocin (Piperacillin + Tazobactam)",
+"userEnteredValue": {
+"stringValue": "Tazocin (Piperacillin + Tazobactam)"
+}
+},
+{
+"formattedValue": "4.5g Q12H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q12H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q12H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q12H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q12H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q12H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q12H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q12H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q8H (>4hrs)"
+}
+},
+{
+"formattedValue": "4.5g Q12H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "4.5g Q12H (>4hrs)"
+}
+},
+{
+"formattedValue": "3.375g~4.5g Q8H (>4hrs)",
+"userEnteredValue": {
+"stringValue": "3.375g~4.5g Q8H (>4hrs)"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefuroxime (2°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Cephalosporins",
+"userEnteredValue": {
+"stringValue": "Cephalosporins"
+}
+},
+{},
+{
+"formattedValue": "Cefuroxime (2°)",
+"userEnteredValue": {
+"stringValue": "Cefuroxime (2°)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefoxitin (2°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Cefoxitin (2°)",
+"userEnteredValue": {
+"stringValue": "Cefoxitin (2°)"
+}
+},
+{
+"formattedValue": "2g QD~QOD",
+"userEnteredValue": {
+"stringValue": "2g QD~QOD"
+}
+},
+{
+"formattedValue": "2g QD~QOD",
+"userEnteredValue": {
+"stringValue": "2g QD~QOD"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g QD~QOD (+ extra 1g AD)",
+"userEnteredValue": {
+"stringValue": "2g QD~QOD (+ extra 1g AD)"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Local phlebitis (rare)",
+"userEnteredValue": {
+"stringValue": "Local phlebitis (rare)"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, increased PT/PTT",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, increased PT/PTT"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefmetazole (2°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Cefmetazole (2°)",
+"userEnteredValue": {
+"stringValue": "Cefmetazole (2°)"
+}
+},
+{
+"formattedValue": "1~2g QOD",
+"userEnteredValue": {
+"stringValue": "1~2g QOD"
+}
+},
+{
+"formattedValue": "1~2g QOD",
+"userEnteredValue": {
+"stringValue": "1~2g QOD"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H"
+}
+},
+{
+"formattedValue": "2g Q6H~Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q6H~Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g QOD; AD",
+"userEnteredValue": {
+"stringValue": "1~2g QOD; AD"
+}
+},
+{},
+{
+"formattedValue": "需補充 Vit K1",
+"userEnteredValue": {
+"stringValue": "需補充 Vit K1"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{},
+{},
+{
+"formattedValue": "Coagulopathy",
+"userEnteredValue": {
+"stringValue": "Coagulopathy"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefixime (3°)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "PO",
+"userEnteredValue": {
+"stringValue": "PO"
+}
+},
+{
+"formattedValue": "Cefixime (3°)",
+"userEnteredValue": {
+"stringValue": "Cefixime (3°)"
+}
+},
+{
+"formattedValue": "200mg QD",
+"userEnteredValue": {
+"stringValue": "200mg QD"
+}
+},
+{
+"formattedValue": "200mg QD",
+"userEnteredValue": {
+"stringValue": "200mg QD"
+}
+},
+{
+"formattedValue": "200mg QD",
+"userEnteredValue": {
+"stringValue": "200mg QD"
+}
+},
+{
+"formattedValue": "200mg QD",
+"userEnteredValue": {
+"stringValue": "200mg QD"
+}
+},
+{
+"formattedValue": "300mg QD",
+"userEnteredValue": {
+"stringValue": "300mg QD"
+}
+},
+{
+"formattedValue": "300mg QD",
+"userEnteredValue": {
+"stringValue": "300mg QD"
+}
+},
+{
+"formattedValue": "300mg QD",
+"userEnteredValue": {
+"stringValue": "300mg QD"
+}
+},
+{
+"formattedValue": "300mg QD",
+"userEnteredValue": {
+"stringValue": "300mg QD"
+}
+},
+{
+"formattedValue": "300mg QD",
+"userEnteredValue": {
+"stringValue": "300mg QD"
+}
+},
+{
+"formattedValue": "400mg QD or 200mg BID",
+"userEnteredValue": {
+"stringValue": "400mg QD or 200mg BID"
+}
+},
+{
+"formattedValue": "400mg QD or 200mg BID",
+"userEnteredValue": {
+"stringValue": "400mg QD or 200mg BID"
+}
+},
+{
+"formattedValue": "400mg QD or 200mg BID",
+"userEnteredValue": {
+"stringValue": "400mg QD or 200mg BID"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ceftriaxone (3°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Ceftriaxone (3°)",
+"userEnteredValue": {
+"stringValue": "Ceftriaxone (3°)"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ceftazidime (3°)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Ceftazidime (3°)",
+"userEnteredValue": {
+"stringValue": "Ceftazidime (3°)"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1~2g QD",
+"userEnteredValue": {
+"stringValue": "1~2g QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "1~2g Q12H~QD"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "1~2g Q8H~Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Q8H~Q12H"
+}
+},
+{
+"formattedValue": "0.5~1.0g QD; AD",
+"userEnteredValue": {
+"stringValue": "0.5~1.0g QD; AD"
+}
+},
+{},
+{
+"formattedValue": "不能用於GPC",
+"userEnteredValue": {
+"stringValue": "不能用於GPC"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Flomoxef (Flumarin)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Flomoxef (Flumarin)",
+"userEnteredValue": {
+"stringValue": "Flomoxef (Flumarin)"
+}
+},
+{
+"formattedValue": "0.5g QD",
+"userEnteredValue": {
+"stringValue": "0.5g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q6H~Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q6H~Q12H"
+}
+},
+{
+"formattedValue": "H/D 前、後 1g",
+"userEnteredValue": {
+"stringValue": "H/D 前、後 1g"
+}
+},
+{},
+{
+"formattedValue": "需補充 Vit K1",
+"userEnteredValue": {
+"stringValue": "需補充 Vit K1"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Brosym (cefoperazone + sulbactam)(3°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Brosym (cefoperazone + sulbactam)(3°)",
+"userEnteredValue": {
+"stringValue": "Brosym (cefoperazone + sulbactam)(3°)"
+}
+},
+{
+"formattedValue": "0.5g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "0.5g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "0.5g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "1g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "1g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "1g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "1g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "1g Sulbactam Q12H",
+"userEnteredValue": {
+"stringValue": "1g Sulbactam Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "1~2g Cefoperazone Q12H",
+"userEnteredValue": {
+"stringValue": "1~2g Cefoperazone Q12H"
+}
+},
+{
+"formattedValue": "0.5g Sulbactam Q12H, AD on dialysis day",
+"userEnteredValue": {
+"stringValue": "0.5g Sulbactam Q12H, AD on dialysis day"
+}
+},
+{
+"formattedValue": "1g Sulbactam Q8H",
+"userEnteredValue": {
+"stringValue": "1g Sulbactam Q8H"
+}
+},
+{
+"formattedValue": "需補充 Vit K1",
+"userEnteredValue": {
+"stringValue": "需補充 Vit K1"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefepime (4°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Cefepime (4°)",
+"userEnteredValue": {
+"stringValue": "Cefepime (4°)"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "2g QD",
+"userEnteredValue": {
+"stringValue": "2g QD"
+}
+},
+{
+"formattedValue": "2g QD",
+"userEnteredValue": {
+"stringValue": "2g QD"
+}
+},
+{
+"formattedValue": "2g QD",
+"userEnteredValue": {
+"stringValue": "2g QD"
+}
+},
+{
+"formattedValue": "2g QD",
+"userEnteredValue": {
+"stringValue": "2g QD"
+}
+},
+{
+"formattedValue": "2g Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q12H"
+}
+},
+{
+"formattedValue": "2g Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q12H"
+}
+},
+{
+"formattedValue": "2g Q12H",
+"userEnteredValue": {
+"stringValue": "2g Q12H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "2g Q8H",
+"userEnteredValue": {
+"stringValue": "2g Q8H"
+}
+},
+{
+"formattedValue": "1g QD, AD",
+"userEnteredValue": {
+"stringValue": "1g QD, AD"
+}
+},
+{
+"formattedValue": "2g Q12H~QD",
+"userEnteredValue": {
+"stringValue": "2g Q12H~QD"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Zavicefta (Ceftazidime + Avibactam) "
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Zavicefta (Ceftazidime + Avibactam) ",
+"userEnteredValue": {
+"stringValue": "Zavicefta (Ceftazidime + Avibactam) "
+}
+},
+{
+"formattedValue": "0.94g QOD, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g QOD, drip > 2hrs"
+}
+},
+{
+"formattedValue": "0.94g QD, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g QD, drip > 2hrs"
+}
+},
+{
+"formattedValue": "0.94g QD, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g QD, drip > 2hrs"
+}
+},
+{
+"formattedValue": "0.94g Q12H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g Q12H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "0.94g Q12H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g Q12H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "0.94g Q12H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "0.94g Q12H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "1.25g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "1.25g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "1.25g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "1.25g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "2.5g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "2.5g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "2.5g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "2.5g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "2.5g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "2.5g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "2.5g Q8H, drip > 2hrs",
+"userEnteredValue": {
+"stringValue": "2.5g Q8H, drip > 2hrs"
+}
+},
+{
+"formattedValue": "As CrCl <= 15; AD",
+"userEnteredValue": {
+"stringValue": "As CrCl <= 15; AD"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "seizures, coma",
+"userEnteredValue": {
+"stringValue": "seizures, coma"
+}
+},
+{},
+{
+"formattedValue": "nausea, vomiting (when with Metronidazole)",
+"userEnteredValue": {
+"stringValue": "nausea, vomiting (when with Metronidazole)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ceftobiprole (5°)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Ceftobiprole (5°)",
+"userEnteredValue": {
+"stringValue": "Ceftobiprole (5°)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Cefiderocol"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Cefiderocol",
+"userEnteredValue": {
+"stringValue": "Cefiderocol"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "注入 10 mL 0.9% 生理食鹽水於 vial 中，並輕輕振搖使之溶解成 11.2 ml 的溶液，靜置直到表面泡沫消失 (通常於 2 分鐘內)，並從已配製完成的小瓶 (vial) 中抽 [] ml的溶液，並將其注入一內含 100 mL 的 0.9% 生理食鹽水袋中，完成製備",
+"userEnteredValue": {
+"stringValue": "注入 10 mL 0.9% 生理食鹽水於 vial 中，並輕輕振搖使之溶解成 11.2 ml 的溶液，靜置直到表面泡沫消失 (通常於 2 分鐘內)，並從已配製完成的小瓶 (vial) 中抽 [] ml的溶液，並將其注入一內含 100 mL 的 0.9% 生理食鹽水袋中，完成製備"
+}
+},
+{
+"formattedValue": "注入 10 mL 0.9% 生理食鹽水於 vial 中，並輕輕振搖使之溶解成 11.2 ml 的溶液，靜置直到表面泡沫消失 (通常於 2 分鐘內)，並從已配製完成的小瓶 (vial) 中抽 [] ml的溶液，並將其注入一內含 100 mL 的 0.9% 生理食鹽水袋中，完成製備",
+"userEnteredValue": {
+"stringValue": "注入 10 mL 0.9% 生理食鹽水於 vial 中，並輕輕振搖使之溶解成 11.2 ml 的溶液，靜置直到表面泡沫消失 (通常於 2 分鐘內)，並從已配製完成的小瓶 (vial) 中抽 [] ml的溶液，並將其注入一內含 100 mL 的 0.9% 生理食鹽水袋中，完成製備"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Ertapenem"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Carbapenems",
+"userEnteredValue": {
+"stringValue": "Carbapenems"
+}
+},
+{
+"formattedValue": "IV/IM",
+"userEnteredValue": {
+"stringValue": "IV/IM"
+}
+},
+{
+"formattedValue": "Ertapenem",
+"userEnteredValue": {
+"stringValue": "Ertapenem"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "500mg QD (150 mg AD if given ≤6 hr bef HD) OR 500 mg 3x/wk AD",
+"userEnteredValue": {
+"stringValue": "500mg QD (150 mg AD if given ≤6 hr bef HD) OR 500 mg 3x/wk AD"
+}
+},
+{
+"formattedValue": "500mg~1g QD",
+"userEnteredValue": {
+"stringValue": "500mg~1g QD"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作;\n不能打 PsA; \nLidocaine diluent for IM, careful of lidocaine allergy ",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作;\n不能打 PsA; \nLidocaine diluent for IM, careful of lidocaine allergy "
+}
+},
+{},
+{
+"formattedValue": "headache",
+"userEnteredValue": {
+"stringValue": "headache"
+}
+},
+{},
+{
+"formattedValue": "increased LFTs",
+"userEnteredValue": {
+"stringValue": "increased LFTs"
+}
+},
+{},
+{
+"formattedValue": "Seizure (very low)",
+"userEnteredValue": {
+"stringValue": "Seizure (very low)"
+}
+},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Local phlebitis, drug rash",
+"userEnteredValue": {
+"stringValue": "Local phlebitis, drug rash"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Culin (Imipenem + Cilastatin)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Culin (Imipenem + Cilastatin)",
+"userEnteredValue": {
+"stringValue": "Culin (Imipenem + Cilastatin)"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "200mg Q6H or 500mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q6H or 500mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q6H or 500mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q6H or 500mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q6H or 500mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q6H or 500mg Q12H"
+}
+},
+{
+"formattedValue": "300mg Q6H or 500mg Q8H",
+"userEnteredValue": {
+"stringValue": "300mg Q6H or 500mg Q8H"
+}
+},
+{
+"formattedValue": "300mg Q6H or 500mg Q8H",
+"userEnteredValue": {
+"stringValue": "300mg Q6H or 500mg Q8H"
+}
+},
+{
+"formattedValue": "400~500mg Q6H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q6H"
+}
+},
+{
+"formattedValue": "400~500mg Q6H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q6H"
+}
+},
+{
+"formattedValue": "400~500mg Q6H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q6H"
+}
+},
+{
+"formattedValue": "500mg Q6H or 1g Q8H",
+"userEnteredValue": {
+"stringValue": "500mg Q6H or 1g Q8H"
+}
+},
+{
+"formattedValue": "200mg Q6H or 500mg Q12H; AD",
+"userEnteredValue": {
+"stringValue": "200mg Q6H or 500mg Q12H; AD"
+}
+},
+{
+"formattedValue": "500mg~1g Q12H",
+"userEnteredValue": {
+"stringValue": "500mg~1g Q12H"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作;\nMeropenem susceptibility should not be relied upon as a surrogate to predict susceptibility to Imipenem",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作;\nMeropenem susceptibility should not be relied upon as a surrogate to predict susceptibility to Imipenem"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Seizure (higher than Meropenem)",
+"userEnteredValue": {
+"stringValue": "Seizure (higher than Meropenem)"
+}
+},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Local phlebitis",
+"userEnteredValue": {
+"stringValue": "Local phlebitis"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, thrombocytopenia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, thrombocytopenia"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Culin (Imipenem + Cilastatin)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"stringValue": "+"
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"stringValue": "++"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (I susceptibility)",
+"userEnteredValue": {
+"stringValue": "IV (I susceptibility)"
+}
+},
+{
+"formattedValue": "Culin (Imipenem + Cilastatin)",
+"userEnteredValue": {
+"stringValue": "Culin (Imipenem + Cilastatin)"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "500mg Q12H",
+"userEnteredValue": {
+"stringValue": "500mg Q12H"
+}
+},
+{
+"formattedValue": "500mg Q12H",
+"userEnteredValue": {
+"stringValue": "500mg Q12H"
+}
+},
+{
+"formattedValue": "500mg Q12H",
+"userEnteredValue": {
+"stringValue": "500mg Q12H"
+}
+},
+{
+"formattedValue": "500mg Q6H",
+"userEnteredValue": {
+"stringValue": "500mg Q6H"
+}
+},
+{
+"formattedValue": "500mg Q6H",
+"userEnteredValue": {
+"stringValue": "500mg Q6H"
+}
+},
+{
+"formattedValue": "750mg Q8H",
+"userEnteredValue": {
+"stringValue": "750mg Q8H"
+}
+},
+{
+"formattedValue": "750mg Q8H",
+"userEnteredValue": {
+"stringValue": "750mg Q8H"
+}
+},
+{
+"formattedValue": "750mg Q8H",
+"userEnteredValue": {
+"stringValue": "750mg Q8H"
+}
+},
+{
+"formattedValue": "1g Q6H",
+"userEnteredValue": {
+"stringValue": "1g Q6H"
+}
+},
+{
+"formattedValue": "500mg Q12H; AD",
+"userEnteredValue": {
+"stringValue": "500mg Q12H; AD"
+}
+},
+{
+"formattedValue": "500mg~1g Q12H",
+"userEnteredValue": {
+"stringValue": "500mg~1g Q12H"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作;\nMeropenem susceptibility should not be relied upon as a surrogate to predict susceptibility to Imipenem",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作;\nMeropenem susceptibility should not be relied upon as a surrogate to predict susceptibility to Imipenem"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Seizure (higher than Meropenem)",
+"userEnteredValue": {
+"stringValue": "Seizure (higher than Meropenem)"
+}
+},
+{},
+{
+"formattedValue": "nausea/vomiting, diarrhea",
+"userEnteredValue": {
+"stringValue": "nausea/vomiting, diarrhea"
+}
+},
+{
+"formattedValue": "Local phlebitis",
+"userEnteredValue": {
+"stringValue": "Local phlebitis"
+}
+},
+{},
+{
+"formattedValue": "neutropenia, eosinophilia, thrombocytopenia",
+"userEnteredValue": {
+"stringValue": "neutropenia, eosinophilia, thrombocytopenia"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Meropenem"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Meropenem",
+"userEnteredValue": {
+"stringValue": "Meropenem"
+}
+},
+{
+"formattedValue": "0.5g QD",
+"userEnteredValue": {
+"stringValue": "0.5g QD"
+}
+},
+{
+"formattedValue": "0.5g QD",
+"userEnteredValue": {
+"stringValue": "0.5g QD"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "0.5g QD; AD",
+"userEnteredValue": {
+"stringValue": "0.5g QD; AD"
+}
+},
+{
+"formattedValue": "750mg Q8H",
+"userEnteredValue": {
+"stringValue": "750mg Q8H"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Seizure (lower than Imipenem)",
+"userEnteredValue": {
+"stringValue": "Seizure (lower than Imipenem)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Meropenem"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Prolonged infusion dose)",
+"userEnteredValue": {
+"stringValue": "IV (Prolonged infusion dose)"
+}
+},
+{
+"formattedValue": "Meropenem",
+"userEnteredValue": {
+"stringValue": "Meropenem"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q12H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "1g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "1g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "1g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]",
+"userEnteredValue": {
+"stringValue": "2g Q8H, drip > 3 hours [熱病dose，感染科不建議]"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Seizure (lower than Imipenem)",
+"userEnteredValue": {
+"stringValue": "Seizure (lower than Imipenem)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Meropenem"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Meropenem",
+"userEnteredValue": {
+"stringValue": "Meropenem"
+}
+},
+{
+"formattedValue": "0.5g QD",
+"userEnteredValue": {
+"stringValue": "0.5g QD"
+}
+},
+{
+"formattedValue": "0.5g QD",
+"userEnteredValue": {
+"stringValue": "0.5g QD"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "0.5g Q12H",
+"userEnteredValue": {
+"stringValue": "0.5g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q12H",
+"userEnteredValue": {
+"stringValue": "1g Q12H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "1g Q8H",
+"userEnteredValue": {
+"stringValue": "1g Q8H"
+}
+},
+{
+"formattedValue": "0.5g QD; AD",
+"userEnteredValue": {
+"stringValue": "0.5g QD; AD"
+}
+},
+{
+"formattedValue": "750mg Q8H",
+"userEnteredValue": {
+"stringValue": "750mg Q8H"
+}
+},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作; Prolonged infusion > 3hrs 可以降低死亡率，雖然熱病建議 Prolonged infusion 時給予的劑量較高，但本院感染科並不建議如此使用\n"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Seizure (lower than Imipenem)",
+"userEnteredValue": {
+"stringValue": "Seizure (lower than Imipenem)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Doripenem"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Doripenem",
+"userEnteredValue": {
+"stringValue": "Doripenem"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "會降低valproate血中濃度甚至導致癲癇發作;\r",
+"userEnteredValue": {
+"stringValue": "會降低valproate血中濃度甚至導致癲癇發作;\r"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Ciprofloxacin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Fluoroquinolone",
+"userEnteredValue": {
+"stringValue": "Fluoroquinolone"
+}
+},
+{
+"formattedValue": "PO",
+"userEnteredValue": {
+"stringValue": "PO"
+}
+},
+{
+"formattedValue": "Ciprofloxacin",
+"userEnteredValue": {
+"stringValue": "Ciprofloxacin"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "500~750mg QD",
+"userEnteredValue": {
+"stringValue": "500~750mg QD"
+}
+},
+{
+"formattedValue": "500~750mg QD",
+"userEnteredValue": {
+"stringValue": "500~750mg QD"
+}
+},
+{
+"formattedValue": "500~750mg QD",
+"userEnteredValue": {
+"stringValue": "500~750mg QD"
+}
+},
+{
+"formattedValue": "500~750mg QD",
+"userEnteredValue": {
+"stringValue": "500~750mg QD"
+}
+},
+{
+"formattedValue": "500~750mg QD",
+"userEnteredValue": {
+"stringValue": "500~750mg QD"
+}
+},
+{
+"formattedValue": "250~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Q12H"
+}
+},
+{
+"formattedValue": "250~750mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~750mg Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Q12H"
+}
+},
+{
+"formattedValue": "250~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~500mg Q12H"
+}
+},
+{
+"formattedValue": "250~750mg Q12H",
+"userEnteredValue": {
+"stringValue": "250~750mg Q12H"
+}
+},
+{
+"formattedValue": "250~500mg QD; AD",
+"userEnteredValue": {
+"stringValue": "250~500mg QD; AD"
+}
+},
+{
+"formattedValue": "250~500mg QD",
+"userEnteredValue": {
+"stringValue": "250~500mg QD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+},
+{
+"formattedValue": "exacerbate muscle weakness in MG",
+"userEnteredValue": {
+"stringValue": "exacerbate muscle weakness in MG"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Thrombocytopenia ",
+"userEnteredValue": {
+"stringValue": "Thrombocytopenia "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ciprofloxacin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO(XR)(Cystitis)",
+"userEnteredValue": {
+"stringValue": "PO(XR)(Cystitis)"
+}
+},
+{
+"formattedValue": "Ciprofloxacin",
+"userEnteredValue": {
+"stringValue": "Ciprofloxacin"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "500mg QD x3 days",
+"userEnteredValue": {
+"stringValue": "500mg QD x3 days"
+}
+},
+{
+"formattedValue": "500mg QD; AD",
+"userEnteredValue": {
+"stringValue": "500mg QD; AD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+},
+{
+"formattedValue": "exacerbate muscle weakness in MG",
+"userEnteredValue": {
+"stringValue": "exacerbate muscle weakness in MG"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Thrombocytopenia ",
+"userEnteredValue": {
+"stringValue": "Thrombocytopenia "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ciprofloxacin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO(XR)(pyelonephritis/cUTI)",
+"userEnteredValue": {
+"stringValue": "PO(XR)(pyelonephritis/cUTI)"
+}
+},
+{
+"formattedValue": "Ciprofloxacin",
+"userEnteredValue": {
+"stringValue": "Ciprofloxacin"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD",
+"userEnteredValue": {
+"stringValue": "1g QD"
+}
+},
+{
+"formattedValue": "1g QD x7~14 days",
+"userEnteredValue": {
+"stringValue": "1g QD x7~14 days"
+}
+},
+{
+"formattedValue": "500mg QD; AD",
+"userEnteredValue": {
+"stringValue": "500mg QD; AD"
+}
+},
+{
+"formattedValue": "500mg QD",
+"userEnteredValue": {
+"stringValue": "500mg QD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+},
+{
+"formattedValue": "exacerbate muscle weakness in MG",
+"userEnteredValue": {
+"stringValue": "exacerbate muscle weakness in MG"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Thrombocytopenia ",
+"userEnteredValue": {
+"stringValue": "Thrombocytopenia "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ciprofloxacin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Ciprofloxacin",
+"userEnteredValue": {
+"stringValue": "Ciprofloxacin"
+}
+},
+{
+"formattedValue": "No data",
+"userEnteredValue": {
+"stringValue": "No data"
+}
+},
+{
+"formattedValue": "200~400mg Q18H~QD",
+"userEnteredValue": {
+"stringValue": "200~400mg Q18H~QD"
+}
+},
+{
+"formattedValue": "200~400mg Q18H~QD",
+"userEnteredValue": {
+"stringValue": "200~400mg Q18H~QD"
+}
+},
+{
+"formattedValue": "200~400mg Q18H~QD",
+"userEnteredValue": {
+"stringValue": "200~400mg Q18H~QD"
+}
+},
+{
+"formattedValue": "200~400mg Q18H~QD",
+"userEnteredValue": {
+"stringValue": "200~400mg Q18H~QD"
+}
+},
+{
+"formattedValue": "200~400mg Q18H~QD",
+"userEnteredValue": {
+"stringValue": "200~400mg Q18H~QD"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg Q8~12H",
+"userEnteredValue": {
+"stringValue": "200~400mg Q8~12H"
+}
+},
+{
+"formattedValue": "200~400mg QD; AD",
+"userEnteredValue": {
+"stringValue": "200~400mg QD; AD"
+}
+},
+{
+"formattedValue": "200~400mg QD",
+"userEnteredValue": {
+"stringValue": "200~400mg QD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+},
+{
+"formattedValue": "exacerbate muscle weakness in MG",
+"userEnteredValue": {
+"stringValue": "exacerbate muscle weakness in MG"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Thrombocytopenia ",
+"userEnteredValue": {
+"stringValue": "Thrombocytopenia "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Levofloxacin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Levofloxacin",
+"userEnteredValue": {
+"stringValue": "Levofloxacin"
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg ST + \" & 500 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg ST + \" & 500 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg ST + \" & 500 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg ST + \" & 500 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg QD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QD\""
+}
+},
+{
+"formattedValue": "750mg QD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QD\""
+}
+},
+{
+"formattedValue": "750mg QD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QD\""
+}
+},
+{
+"formattedValue": "750mg QD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg QD\""
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"formulaValue": "=750 & \"mg ST + \" & 500 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "750mg ST + 500mg QOD",
+"userEnteredValue": {
+"stringValue": "750mg ST + 500mg QOD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Reversible adrenal insufficiency",
+"userEnteredValue": {
+"stringValue": "Reversible adrenal insufficiency"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Moxifloxacin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Moxifloxacin",
+"userEnteredValue": {
+"stringValue": "Moxifloxacin"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "400mg QD",
+"userEnteredValue": {
+"stringValue": "400mg QD"
+}
+},
+{
+"formattedValue": "注意 QTc prolonged; \nagainst respiratory and enteric pathogens",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged; \nagainst respiratory and enteric pathogens"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Nemonoxacin "
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Nemonoxacin ",
+"userEnteredValue": {
+"stringValue": "Nemonoxacin "
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Teicoplanin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Glyco/Lipo",
+"userEnteredValue": {
+"stringValue": "Glyco/Lipo"
+}
+},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Teicoplanin",
+"userEnteredValue": {
+"stringValue": "Teicoplanin"
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QOD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QOD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QOD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QOD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "360mg Q12H x3 doses then 360mg QD",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "360 Q12H x3 doses then 360mg QOD",
+"userEnteredValue": {
+"formulaValue": "= 6*'操作區'!$C$5 & \" Q12H x3 doses then \" & 6*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "Not removed by HD; \nTarget trough (Normal): >15 μg/mL; \nTarget trough (Bone and joint): >20 μg/mL; \nTarget trough (Endocarditis): >30 μg/mL",
+"userEnteredValue": {
+"stringValue": "Not removed by HD; \nTarget trough (Normal): >15 μg/mL; \nTarget trough (Bone and joint): >20 μg/mL; \nTarget trough (Endocarditis): >30 μg/mL"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Teicoplanin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (感染科建議)",
+"userEnteredValue": {
+"stringValue": "IV (感染科建議)"
+}
+},
+{
+"formattedValue": "Teicoplanin",
+"userEnteredValue": {
+"stringValue": "Teicoplanin"
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QOD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QOD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QOD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QOD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "600~720mg Q12H x3 doses then 480mg QD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "600~720 Q12H x3 doses then 480mg QOD",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 8*'操作區'!$C$5 & \"mg QOD\""
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Teicoplanin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Bone and joint)",
+"userEnteredValue": {
+"stringValue": "IV (Bone and joint)"
+}
+},
+{
+"formattedValue": "Teicoplanin",
+"userEnteredValue": {
+"stringValue": "Teicoplanin"
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Teicoplanin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Endocarditis)",
+"userEnteredValue": {
+"stringValue": "IV (Endocarditis)"
+}
+},
+{
+"formattedValue": "Teicoplanin",
+"userEnteredValue": {
+"stringValue": "Teicoplanin"
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg Q3D",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg Q3D\""
+}
+},
+{
+"formattedValue": "720 Q12H x3 doses then 720mg QOD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \" Q12H x3 doses then \" & 12*'操作區'!$C$5 & \"mg QOD\""
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Vancomycin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (AUC)",
+"userEnteredValue": {
+"stringValue": "IV (AUC)"
+}
+},
+{
+"formattedValue": "Vancomycin",
+"userEnteredValue": {
+"stringValue": "Vancomycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "肺部穿透力差\nMIC>1mg/L的菌株，劑量易造成毒性; \nPeak：\n靜脈輸注完後 1 個小時抽血; 目前已不建議抽測 peak\nTrough：\n到達穩定狀態的抽血時間大約是四個劑量之後，即第 5 個劑量給藥前 30 分鐘抽血",
+"userEnteredValue": {
+"stringValue": "肺部穿透力差\nMIC>1mg/L的菌株，劑量易造成毒性; \nPeak：\n靜脈輸注完後 1 個小時抽血; 目前已不建議抽測 peak\nTrough：\n到達穩定狀態的抽血時間大約是四個劑量之後，即第 5 個劑量給藥前 30 分鐘抽血"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "red man syndrome",
+"userEnteredValue": {
+"stringValue": "red man syndrome"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Vancomycin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Trough)",
+"userEnteredValue": {
+"stringValue": "IV (Trough)"
+}
+},
+{
+"formattedValue": "Vancomycin",
+"userEnteredValue": {
+"stringValue": "Vancomycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "red man syndrome",
+"userEnteredValue": {
+"stringValue": "red man syndrome"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Vancomycin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO (C. difficile)",
+"userEnteredValue": {
+"stringValue": "PO (C. difficile)"
+}
+},
+{
+"formattedValue": "Vancomycin",
+"userEnteredValue": {
+"stringValue": "Vancomycin"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+},
+{
+"formattedValue": "125mg Q6H x10 days",
+"userEnteredValue": {
+"stringValue": "125mg Q6H x10 days"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Daptomycin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Daptomycin",
+"userEnteredValue": {
+"stringValue": "Daptomycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "於洗腎日在洗腎後給予",
+"userEnteredValue": {
+"stringValue": "於洗腎日在洗腎後給予"
+}
+},
+{},
+{
+"formattedValue": "會被Pulmonary surfactant分解，故不可用於Pneumonia & 右心 IE\n劑量以 Ideal BW 計算",
+"userEnteredValue": {
+"stringValue": "會被Pulmonary surfactant分解，故不可用於Pneumonia & 右心 IE\n劑量以 Ideal BW 計算"
+}
+},
+{
+"formattedValue": "1",
+"userEnteredValue": {
+"numberValue": 1
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Daptomycin"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (Bacteremia:VRE)",
+"userEnteredValue": {
+"stringValue": "IV (Bacteremia:VRE)"
+}
+},
+{
+"formattedValue": "Daptomycin",
+"userEnteredValue": {
+"stringValue": "Daptomycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "600~720mg QD (請計算理想體重)",
+"userEnteredValue": {
+"formulaValue": "=10*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg QD (請計算理想體重)\" "
+}
+},
+{
+"formattedValue": "於洗腎日在洗腎後給予",
+"userEnteredValue": {
+"stringValue": "於洗腎日在洗腎後給予"
+}
+},
+{},
+{
+"formattedValue": "會被Pulmonary surfactant分解，故不可用於Pneumonia & 右心 IE\n劑量以 Ideal BW 計算",
+"userEnteredValue": {
+"stringValue": "會被Pulmonary surfactant分解，故不可用於Pneumonia & 右心 IE\n劑量以 Ideal BW 計算"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Linezolid (ZYVOX)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Oxazolid",
+"userEnteredValue": {
+"stringValue": "Oxazolid"
+}
+},
+{
+"formattedValue": "PO/IV (uncomplicated, e.g. Skin)",
+"userEnteredValue": {
+"stringValue": "PO/IV (uncomplicated, e.g. Skin)"
+}
+},
+{
+"formattedValue": "Linezolid (ZYVOX)",
+"userEnteredValue": {
+"stringValue": "Linezolid (ZYVOX)"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H; AD",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H; AD"
+}
+},
+{
+"formattedValue": "400mg or 600mg Q12H",
+"userEnteredValue": {
+"stringValue": "400mg or 600mg Q12H"
+}
+},
+{},
+{},
+{
+"formattedValue": "Lactic acidosis",
+"userEnteredValue": {
+"stringValue": "Lactic acidosis"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "peripheral neuropathy, optic neuropathy",
+"userEnteredValue": {
+"stringValue": "peripheral neuropathy, optic neuropathy"
+}
+},
+{},
+{
+"formattedValue": "pancreatitis ",
+"userEnteredValue": {
+"stringValue": "pancreatitis "
+}
+},
+{},
+{},
+{
+"formattedValue": "Reversible myelosuppression after >2 weeks",
+"userEnteredValue": {
+"stringValue": "Reversible myelosuppression after >2 weeks"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Linezolid (ZYVOX)"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Oxazolid",
+"userEnteredValue": {
+"stringValue": "Oxazolid"
+}
+},
+{
+"formattedValue": "PO/IV (complicated, e.g. pneumonia)",
+"userEnteredValue": {
+"stringValue": "PO/IV (complicated, e.g. pneumonia)"
+}
+},
+{
+"formattedValue": "Linezolid (ZYVOX)",
+"userEnteredValue": {
+"stringValue": "Linezolid (ZYVOX)"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{
+"formattedValue": "600mg Q12H; AD",
+"userEnteredValue": {
+"stringValue": "600mg Q12H; AD"
+}
+},
+{
+"formattedValue": "600mg Q12H",
+"userEnteredValue": {
+"stringValue": "600mg Q12H"
+}
+},
+{},
+{},
+{
+"formattedValue": "Lactic acidosis",
+"userEnteredValue": {
+"stringValue": "Lactic acidosis"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "peripheral neuropathy, optic neuropathy",
+"userEnteredValue": {
+"stringValue": "peripheral neuropathy, optic neuropathy"
+}
+},
+{},
+{
+"formattedValue": "pancreatitis ",
+"userEnteredValue": {
+"stringValue": "pancreatitis "
+}
+},
+{},
+{},
+{
+"formattedValue": "Reversible myelosuppression after >2 weeks",
+"userEnteredValue": {
+"stringValue": "Reversible myelosuppression after >2 weeks"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Minocycline"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO/IV",
+"userEnteredValue": {
+"stringValue": "PO/IV"
+}
+},
+{
+"formattedValue": "Minocycline",
+"userEnteredValue": {
+"stringValue": "Minocycline"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "200mg loading, then 100mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg loading, then 100mg Q12H"
+}
+},
+{
+"formattedValue": "Infuse IV doses > 60 minutes;\n前驅物含Mg!!! 腎功能不佳者請監測",
+"userEnteredValue": {
+"stringValue": "Infuse IV doses > 60 minutes;\n前驅物含Mg!!! 腎功能不佳者請監測"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "pancreatitis ",
+"userEnteredValue": {
+"stringValue": "pancreatitis "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Minocycline"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "Stenotrophomonas m.",
+"userEnteredValue": {
+"stringValue": "Stenotrophomonas m."
+}
+},
+{
+"formattedValue": "Minocycline",
+"userEnteredValue": {
+"stringValue": "Minocycline"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+},
+{
+"formattedValue": "200mg Q12H",
+"userEnteredValue": {
+"stringValue": "200mg Q12H"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Tigecycline"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Tetracyclines",
+"userEnteredValue": {
+"stringValue": "Tetracyclines"
+}
+},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Tigecycline",
+"userEnteredValue": {
+"stringValue": "Tigecycline"
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 50mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 50mg Q12h\""
+}
+},
+{
+"formattedValue": "先天抗藥性: P. aeruginosa, Providencia, Proteus, Morganella\n在血液及尿液中濃度低。單用會造成mortality 上升。\nChild-Pugh Class C: 100 mg IV, then 25 mg IV q12h",
+"userEnteredValue": {
+"stringValue": "先天抗藥性: P. aeruginosa, Providencia, Proteus, Morganella\n在血液及尿液中濃度低。單用會造成mortality 上升。\nChild-Pugh Class C: 100 mg IV, then 25 mg IV q12h"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "pseudotumor cerebri",
+"userEnteredValue": {
+"stringValue": "pseudotumor cerebri"
+}
+},
+{},
+{
+"formattedValue": "N/V, pancreatitis ",
+"userEnteredValue": {
+"stringValue": "N/V, pancreatitis "
+}
+},
+{
+"formattedValue": "photosensitivity",
+"userEnteredValue": {
+"stringValue": "photosensitivity"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Tigecycline"
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV (Child-Pugh C)",
+"userEnteredValue": {
+"stringValue": "IV (Child-Pugh C)"
+}
+},
+{
+"formattedValue": "Tigecycline",
+"userEnteredValue": {
+"stringValue": "Tigecycline"
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "100mg, then 25mg Q12h",
+"userEnteredValue": {
+"formulaValue": "=\"100mg, then 25mg Q12h\""
+}
+},
+{
+"formattedValue": "先天抗藥性: P. aeruginosa, Providencia, Proteus, Morganella\n在血液及尿液中濃度低。單用會造成mortality 上升。\nChild-Pugh Class C: 100 mg IV, then 25 mg IV q12h",
+"userEnteredValue": {
+"stringValue": "先天抗藥性: P. aeruginosa, Providencia, Proteus, Morganella\n在血液及尿液中濃度低。單用會造成mortality 上升。\nChild-Pugh Class C: 100 mg IV, then 25 mg IV q12h"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "pseudotumor cerebri",
+"userEnteredValue": {
+"stringValue": "pseudotumor cerebri"
+}
+},
+{},
+{
+"formattedValue": "N/V, pancreatitis ",
+"userEnteredValue": {
+"stringValue": "N/V, pancreatitis "
+}
+},
+{
+"formattedValue": "photosensitivity",
+"userEnteredValue": {
+"stringValue": "photosensitivity"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Erythromycin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Macrolides",
+"userEnteredValue": {
+"stringValue": "Macrolides"
+}
+},
+{},
+{
+"formattedValue": "Erythromycin",
+"userEnteredValue": {
+"stringValue": "Erythromycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Azithromycin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Azithromycin",
+"userEnteredValue": {
+"stringValue": "Azithromycin"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Clindamycin"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Lincosamide",
+"userEnteredValue": {
+"stringValue": "Lincosamide"
+}
+},
+{},
+{
+"formattedValue": "Clindamycin",
+"userEnteredValue": {
+"stringValue": "Clindamycin"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Colistin (polymyxin E)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Polymyxins",
+"userEnteredValue": {
+"stringValue": "Polymyxins"
+}
+},
+{
+"formattedValue": "INHL (Decolonization)",
+"userEnteredValue": {
+"stringValue": "INHL (Decolonization)"
+}
+},
+{
+"formattedValue": "Colistin (polymyxin E)",
+"userEnteredValue": {
+"stringValue": "Colistin (polymyxin E)"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "2M IU Q12H",
+"userEnteredValue": {
+"stringValue": "2M IU Q12H"
+}
+},
+{
+"formattedValue": "先天抗藥性: Serratia marcescens, Proteus mirabilis, Burkholderia spp., Stenotrophomonas maltophilia, Elizabethkingia spp., Morganella spp., Providencia spp., Moraxella catarrhalis\n1 vial = 2 百萬單位= CoIistimethate sodium (CMS) 160mg = CoIistin 66.8mg\n1 mg CBA (colistin base activity) = 30,000 IU CMS (colistimethate, prodrug) = 2.4 mg CMS",
+"userEnteredValue": {
+"stringValue": "先天抗藥性: Serratia marcescens, Proteus mirabilis, Burkholderia spp., Stenotrophomonas maltophilia, Elizabethkingia spp., Morganella spp., Providencia spp., Moraxella catarrhalis\n1 vial = 2 百萬單位= CoIistimethate sodium (CMS) 160mg = CoIistin 66.8mg\n1 mg CBA (colistin base activity) = 30,000 IU CMS (colistimethate, prodrug) = 2.4 mg CMS"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Colistin (polymyxin E)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "INHL (Treatment)",
+"userEnteredValue": {
+"stringValue": "INHL (Treatment)"
+}
+},
+{
+"formattedValue": "Colistin (polymyxin E)",
+"userEnteredValue": {
+"stringValue": "Colistin (polymyxin E)"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+},
+{
+"formattedValue": "2M IU Q8H",
+"userEnteredValue": {
+"stringValue": "2M IU Q8H"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Colistin (polymyxin E)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Colistin (polymyxin E)",
+"userEnteredValue": {
+"stringValue": "Colistin (polymyxin E)"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Bobimixyn (Polymyxin B)"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Bobimixyn (Polymyxin B)",
+"userEnteredValue": {
+"stringValue": "Bobimixyn (Polymyxin B)"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "請勿用於 UTI; 請勿使用 INHL\n先天抗藥性: Serratia marcescens, Proteus mirabilis, Burkholderia spp., Stenotrophomonas maltophilia, Elizabethkingia spp., Morganella spp., Providencia spp., Moraxella catarrhalis",
+"userEnteredValue": {
+"stringValue": "請勿用於 UTI; 請勿使用 INHL\n先天抗藥性: Serratia marcescens, Proteus mirabilis, Burkholderia spp., Stenotrophomonas maltophilia, Elizabethkingia spp., Morganella spp., Providencia spp., Moraxella catarrhalis"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Amikacin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Aminoglycosides",
+"userEnteredValue": {
+"stringValue": "Aminoglycosides"
+}
+},
+{
+"formattedValue": "IV (Loading)",
+"userEnteredValue": {
+"stringValue": "IV (Loading)"
+}
+},
+{
+"formattedValue": "Amikacin",
+"userEnteredValue": {
+"stringValue": "Amikacin"
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{
+"formattedValue": "900mg ST",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg ST\""
+}
+},
+{},
+{
+"formattedValue": "IV form 肺部穿透力差\nRun >1 hr; \n一天一次: Target Trough <1 μg/mL; Target peak 56-64 μg/mL; \n一天數次: Target Peak 15–30 μg/mL, Trough 5–10 μg/mL",
+"userEnteredValue": {
+"stringValue": "IV form 肺部穿透力差\nRun >1 hr; \n一天一次: Target Trough <1 μg/mL; Target peak 56-64 μg/mL; \n一天數次: Target Peak 15–30 μg/mL, Trough 5–10 μg/mL"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Amikacin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (一天一次)",
+"userEnteredValue": {
+"stringValue": "IV (一天一次)"
+}
+},
+{
+"formattedValue": "Amikacin",
+"userEnteredValue": {
+"stringValue": "Amikacin"
+}
+},
+{
+"formattedValue": "180mg Q3D and AD",
+"userEnteredValue": {
+"formulaValue": "=IF($A$7>30, 3*$A$11 & \"mg Q3D and AD\", 3*'操作區'!$C$5 & \"mg Q3D and AD\")"
+}
+},
+{
+"formattedValue": "180mg Q3D and AD",
+"userEnteredValue": {
+"formulaValue": "=3*'操作區'!$C$5 & \"mg Q3D and AD\""
+}
+},
+{
+"formattedValue": "240mg QOD",
+"userEnteredValue": {
+"formulaValue": "=4*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "240mg QOD",
+"userEnteredValue": {
+"formulaValue": "=4*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "450mg QOD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "450mg QOD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "240mg QD",
+"userEnteredValue": {
+"formulaValue": "=4*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "720mg QD",
+"userEnteredValue": {
+"formulaValue": "=12*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "900mg QD",
+"userEnteredValue": {
+"formulaValue": "=15*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "180mg Q3D and AD",
+"userEnteredValue": {
+"formulaValue": "=3*'操作區'!$C$5 & \"mg Q3D and AD\""
+}
+},
+{
+"formattedValue": "No data\t",
+"userEnteredValue": {
+"stringValue": "No data\t"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Amikacin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV (一天數次)",
+"userEnteredValue": {
+"stringValue": "IV (一天數次)"
+}
+},
+{
+"formattedValue": "Amikacin",
+"userEnteredValue": {
+"stringValue": "Amikacin"
+}
+},
+{
+"formattedValue": "450mg QOD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "450mg QOD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QOD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg QOD + extra 225mg AD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QOD + extra \" & 3.75*'操作區'!$C$5 & \"mg AD\""
+}
+},
+{
+"formattedValue": "450mg QD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg QD\""
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Amikacin"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "INHL",
+"userEnteredValue": {
+"stringValue": "INHL"
+}
+},
+{
+"formattedValue": "Amikacin",
+"userEnteredValue": {
+"stringValue": "Amikacin"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+},
+{
+"formattedValue": "400~500mg Q12H",
+"userEnteredValue": {
+"stringValue": "400~500mg Q12H"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Baktar (TMP/SMX)(Dose base on TMP)"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "OTHER",
+"userEnteredValue": {
+"stringValue": "OTHER"
+}
+},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Baktar (TMP/SMX)(Dose base on TMP)",
+"userEnteredValue": {
+"stringValue": "Baktar (TMP/SMX)(Dose base on TMP)"
+}
+},
+{
+"formattedValue": "不建議, 若需使用則 300~600mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"不建議, 若需使用則 \" & 5*'操作區'!$C$5 & \"~\" & 10*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "不建議, 若需使用則 300~600mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"不建議, 若需使用則 \" & 5*'操作區'!$C$5 & \"~\" & 10*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "150~300mg/day divided Q12H",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 5*'操作區'!$C$5 & \"mg/day divided Q12H\""
+}
+},
+{
+"formattedValue": "150~300mg/day divided Q12H",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 5*'操作區'!$C$5 & \"mg/day divided Q12H\""
+}
+},
+{
+"formattedValue": "150~300mg/day divided Q12H",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 5*'操作區'!$C$5 & \"mg/day divided Q12H\""
+}
+},
+{
+"formattedValue": "150~300mg/day divided Q12H",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 5*'操作區'!$C$5 & \"mg/day divided Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "300~1200mg/day divided Q6~Q12H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 20*'操作區'!$C$5 & \"mg/day divided Q6~Q12H\""
+}
+},
+{
+"formattedValue": "不建議, 若需使用則 300~600mg QD; AD",
+"userEnteredValue": {
+"formulaValue": "=\"不建議, 若需使用則 \" & 5*'操作區'!$C$5 & \"~\" & 10*'操作區'!$C$5 & \"mg QD; AD\""
+}
+},
+{
+"formattedValue": "300mg Q8H",
+"userEnteredValue": {
+"formulaValue": "= 5*'操作區'!$C$5 & \"mg Q8H\""
+}
+},
+{
+"formattedValue": "Dose based on TMP; 每 5ml in 75ml D5W (in N/S 可能會結晶)\nnot to treat enterococcal cystitis, streptococcal pharyngitis despite active in vitro\n注意高血鉀，腎功能差、併用 Spirolactone、ACEI、ARB 須謹慎 ",
+"userEnteredValue": {
+"stringValue": "Dose based on TMP; 每 5ml in 75ml D5W (in N/S 可能會結晶)\nnot to treat enterococcal cystitis, streptococcal pharyngitis despite active in vitro\n注意高血鉀，腎功能差、併用 Spirolactone、ACEI、ARB 須謹慎 "
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Baktar (TMP/SMX)(Dose base on TMP)"
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "+",
+"userEnteredValue": {
+"formulaValue": "= \"+\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "Stenotrophomonas m.",
+"userEnteredValue": {
+"stringValue": "Stenotrophomonas m."
+}
+},
+{
+"formattedValue": "Baktar (TMP/SMX)(Dose base on TMP)",
+"userEnteredValue": {
+"stringValue": "Baktar (TMP/SMX)(Dose base on TMP)"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+},
+{
+"formattedValue": "480~720mg/day divided Q8~Q12H",
+"userEnteredValue": {
+"formulaValue": "=8*'操作區'!$C$5 & \"~\" & 12*'操作區'!$C$5 & \"mg/day divided Q8~Q12H\""
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Metronidazole"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "++",
+"userEnteredValue": {
+"formulaValue": "= \"++\""
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Metronidazole",
+"userEnteredValue": {
+"stringValue": "Metronidazole"
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "450mg Q12H; AD",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q12H\" & \"; AD\""
+}
+},
+{
+"formattedValue": "450mg Q6H",
+"userEnteredValue": {
+"formulaValue": "=7.5*'操作區'!$C$5 & \"mg Q6H\""
+}
+},
+{
+"formattedValue": "50% dosage reduction recommended for severe (Child-Pugh Class C) impairment",
+"userEnteredValue": {
+"stringValue": "50% dosage reduction recommended for severe (Child-Pugh Class C) impairment"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Aseptic meningitis, encephalopathy, seizures",
+"userEnteredValue": {
+"stringValue": "Aseptic meningitis, encephalopathy, seizures"
+}
+},
+{},
+{
+"formattedValue": "acute pancreatitis",
+"userEnteredValue": {
+"stringValue": "acute pancreatitis"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Rifampin"
+},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Rifampin",
+"userEnteredValue": {
+"stringValue": "Rifampin"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Fosfomycin "
+},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Fosfomycin ",
+"userEnteredValue": {
+"stringValue": "Fosfomycin "
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "須注意Hypernatremia; 經驗性使用 1g Q12H",
+"userEnteredValue": {
+"stringValue": "須注意Hypernatremia; 經驗性使用 1g Q12H"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Fluconazole"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{
+"formattedValue": "Antifungal ",
+"userEnteredValue": {
+"stringValue": "Antifungal "
+}
+},
+{
+"formattedValue": "IV/PO",
+"userEnteredValue": {
+"stringValue": "IV/PO"
+}
+},
+{
+"formattedValue": "Fluconazole",
+"userEnteredValue": {
+"stringValue": "Fluconazole"
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "50~200mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"50~200mg QD\""
+}
+},
+{
+"formattedValue": "100~400mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"100~400mg QD\""
+}
+},
+{
+"formattedValue": "100~400mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"100~400mg QD\""
+}
+},
+{
+"formattedValue": "100~400mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"100~400mg QD\""
+}
+},
+{
+"formattedValue": "100~400mg QD",
+"userEnteredValue": {
+"formulaValue": "=\"100~400mg QD\""
+}
+},
+{
+"formattedValue": "50-200 mg q24h (非洗腎日), 100-400 mg (full dose) AD (洗腎日)",
+"userEnteredValue": {
+"formulaValue": "=\"50-200 mg q24h (非洗腎日), 100-400 mg (full dose) AD (洗腎日)\""
+}
+},
+{},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Voriconazole"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO",
+"userEnteredValue": {
+"stringValue": "PO"
+}
+},
+{
+"formattedValue": "Voriconazole",
+"userEnteredValue": {
+"stringValue": "Voriconazole"
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "200 mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=\"200 mg Q12H\""
+}
+},
+{
+"formattedValue": "注意 QTc prolonged\n應飯前 2hrs 服用，因為食物會影響吸收\n[熱病]CrCl <50 mL/min.的病人應以口服給予，避免IV，因其IV賦形劑 SBECD (sulfobutylether-β cyclodextrin) 會於體內累積，進而可能導致 Hallucinations, hypoglycemia, electrolyte disturbance and pneumonitis ",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged\n應飯前 2hrs 服用，因為食物會影響吸收\n[熱病]CrCl <50 mL/min.的病人應以口服給予，避免IV，因其IV賦形劑 SBECD (sulfobutylether-β cyclodextrin) 會於體內累積，進而可能導致 Hallucinations, hypoglycemia, electrolyte disturbance and pneumonitis "
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Voriconazole"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Voriconazole",
+"userEnteredValue": {
+"stringValue": "Voriconazole"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "Avoid",
+"userEnteredValue": {
+"stringValue": "Avoid"
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "360mg Q12H ST*2, then 180~240mg Q12H",
+"userEnteredValue": {
+"formulaValue": "=6*'操作區'!$C$5 & \"mg Q12H ST*2, then \" & 3*'操作區'!$C$5 & \"~\" & 4*'操作區'!$C$5 & \"mg Q12H\""
+}
+},
+{
+"formattedValue": "注意 QTc prolonged",
+"userEnteredValue": {
+"stringValue": "注意 QTc prolonged"
+}
+},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "QTc prolonged",
+"userEnteredValue": {
+"stringValue": "QTc prolonged"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Flucytosine"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "PO",
+"userEnteredValue": {
+"stringValue": "PO"
+}
+},
+{
+"formattedValue": "Flucytosine",
+"userEnteredValue": {
+"stringValue": "Flucytosine"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Anidulafungin = ERAXIS"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV (Candidemia)",
+"userEnteredValue": {
+"stringValue": "IV (Candidemia)"
+}
+},
+{
+"formattedValue": "Anidulafungin = ERAXIS",
+"userEnteredValue": {
+"stringValue": "Anidulafungin = ERAXIS"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "200mg ST, then 100mg QD",
+"userEnteredValue": {
+"stringValue": "200mg ST, then 100mg QD"
+}
+},
+{
+"formattedValue": "不能治療 UTI",
+"userEnteredValue": {
+"stringValue": "不能治療 UTI"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Anidulafungin = ERAXIS"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV (Esophageal Candida)",
+"userEnteredValue": {
+"stringValue": "IV (Esophageal Candida)"
+}
+},
+{
+"formattedValue": "Anidulafungin = ERAXIS",
+"userEnteredValue": {
+"stringValue": "Anidulafungin = ERAXIS"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "100mg ST, then 50mg QD",
+"userEnteredValue": {
+"stringValue": "100mg ST, then 50mg QD"
+}
+},
+{
+"formattedValue": "不能治療 UTI",
+"userEnteredValue": {
+"stringValue": "不能治療 UTI"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Isavuconazole"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Isavuconazole",
+"userEnteredValue": {
+"stringValue": "Isavuconazole"
+}
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "一支cresemba加入5 mL注射用水，輕輕搖晃，使粉末完全溶解, 之後稀釋,  之後再用normal \r\nsaline稀釋成20cc 從NG管灌, 灌完再沖10cc的水",
+"userEnteredValue": {
+"stringValue": "一支cresemba加入5 mL注射用水，輕輕搖晃，使粉末完全溶解, 之後稀釋,  之後再用normal \r\nsaline稀釋成20cc 從NG管灌, 灌完再沖10cc的水"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Amphotericin B"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "v",
+"userEnteredValue": {
+"stringValue": "v"
+}
+},
+{},
+{},
+{
+"formattedValue": "Amphotericin B",
+"userEnteredValue": {
+"stringValue": "Amphotericin B"
+}
+}
+]
+},
+{},
+{
+"values": [
+{},
+{
+"formattedValue": "Acyclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "Antiviral",
+"userEnteredValue": {
+"stringValue": "Antiviral"
+}
+},
+{
+"formattedValue": "PO (HSV)",
+"userEnteredValue": {
+"stringValue": "PO (HSV)"
+}
+},
+{
+"formattedValue": "Acyclovir",
+"userEnteredValue": {
+"stringValue": "Acyclovir"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "400mg Q8H",
+"userEnteredValue": {
+"stringValue": "400mg Q8H"
+}
+},
+{
+"formattedValue": "800mg Q12H; extra dose AD",
+"userEnteredValue": {
+"stringValue": "800mg Q12H; extra dose AD"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{
+"formattedValue": "Herpes simplex virus\nVaricella-zoster virus\n(not CMV)\n腦炎、腦膜炎10/kg\npost-hydration + pre-hydration",
+"userEnteredValue": {
+"stringValue": "Herpes simplex virus\nVaricella-zoster virus\n(not CMV)\n腦炎、腦膜炎10/kg\npost-hydration + pre-hydration"
+}
+},
+{},
+{
+"formattedValue": "vertigo",
+"userEnteredValue": {
+"stringValue": "vertigo"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "hallucinations, death delusions, and involuntary movements",
+"userEnteredValue": {
+"stringValue": "hallucinations, death delusions, and involuntary movements"
+}
+},
+{
+"formattedValue": "arthralgia, muscle cramps",
+"userEnteredValue": {
+"stringValue": "arthralgia, muscle cramps"
+}
+},
+{
+"formattedValue": "diarrhea",
+"userEnteredValue": {
+"stringValue": "diarrhea"
+}
+},
+{},
+{
+"formattedValue": "menstrual abnormalities",
+"userEnteredValue": {
+"stringValue": "menstrual abnormalities"
+}
+},
+{
+"formattedValue": "lymphadenopathy",
+"userEnteredValue": {
+"stringValue": "lymphadenopathy"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Acyclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "PO (VZV)",
+"userEnteredValue": {
+"stringValue": "PO (VZV)"
+}
+},
+{
+"formattedValue": "Acyclovir",
+"userEnteredValue": {
+"stringValue": "Acyclovir"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg Q8H",
+"userEnteredValue": {
+"stringValue": "800mg Q8H"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg PID",
+"userEnteredValue": {
+"stringValue": "800mg PID"
+}
+},
+{
+"formattedValue": "800mg Q12H; extra dose AD",
+"userEnteredValue": {
+"stringValue": "800mg Q12H; extra dose AD"
+}
+},
+{
+"formattedValue": "800mg Q12H",
+"userEnteredValue": {
+"stringValue": "800mg Q12H"
+}
+},
+{},
+{},
+{
+"formattedValue": "vertigo",
+"userEnteredValue": {
+"stringValue": "vertigo"
+}
+},
+{},
+{},
+{},
+{
+"formattedValue": "hallucinations, death delusions, and involuntary movements",
+"userEnteredValue": {
+"stringValue": "hallucinations, death delusions, and involuntary movements"
+}
+},
+{
+"formattedValue": "arthralgia, muscle cramps",
+"userEnteredValue": {
+"stringValue": "arthralgia, muscle cramps"
+}
+},
+{
+"formattedValue": "diarrhea",
+"userEnteredValue": {
+"stringValue": "diarrhea"
+}
+},
+{},
+{
+"formattedValue": "menstrual abnormalities",
+"userEnteredValue": {
+"stringValue": "menstrual abnormalities"
+}
+},
+{
+"formattedValue": "lymphadenopathy",
+"userEnteredValue": {
+"stringValue": "lymphadenopathy"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Acyclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Acyclovir",
+"userEnteredValue": {
+"stringValue": "Acyclovir"
+}
+},
+{
+"formattedValue": "150~375mg QD",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 6.25*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "150~375mg QD",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 6.25*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q12H~QD",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q12H~QD\""
+}
+},
+{
+"formattedValue": "300~750mg Q8H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q8H\""
+}
+},
+{
+"formattedValue": "300~750mg Q8H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q8H\""
+}
+},
+{
+"formattedValue": "300~750mg Q8H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q8H\""
+}
+},
+{
+"formattedValue": "300~750mg Q8H",
+"userEnteredValue": {
+"formulaValue": "=5*'操作區'!$C$5 & \"~\" & 12.5*'操作區'!$C$5 & \"mg Q8H\""
+}
+},
+{
+"formattedValue": "150~375mg QD; AD",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 6.25*'操作區'!$C$5 & \"mg QD; AD\""
+}
+},
+{
+"formattedValue": "150~375mg QD",
+"userEnteredValue": {
+"formulaValue": "=2.5*'操作區'!$C$5 & \"~\" & 6.25*'操作區'!$C$5 & \"mg QD\""
+}
+},
+{},
+{},
+{
+"formattedValue": "Phlebitis",
+"userEnteredValue": {
+"stringValue": "Phlebitis"
+}
+},
+{
+"formattedValue": "↑ creatinine, hematuria; high doses may crystallize in renal tubules",
+"userEnteredValue": {
+"stringValue": "↑ creatinine, hematuria; high doses may crystallize in renal tubules"
+}
+},
+{
+"formattedValue": "↑ ALT, AST",
+"userEnteredValue": {
+"stringValue": "↑ ALT, AST"
+}
+},
+{},
+{
+"formattedValue": "confusion, hallucinations, delirium, seizures, coma—all reversible",
+"userEnteredValue": {
+"stringValue": "confusion, hallucinations, delirium, seizures, coma—all reversible"
+}
+},
+{},
+{
+"formattedValue": "nausea",
+"userEnteredValue": {
+"stringValue": "nausea"
+}
+},
+{},
+{},
+{
+"formattedValue": "neutropenia",
+"userEnteredValue": {
+"stringValue": "neutropenia"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ganciclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "PO",
+"userEnteredValue": {
+"stringValue": "PO"
+}
+},
+{
+"formattedValue": "Ganciclovir",
+"userEnteredValue": {
+"stringValue": "Ganciclovir"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ganciclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV (induction)",
+"userEnteredValue": {
+"stringValue": "IV (induction)"
+}
+},
+{
+"formattedValue": "Ganciclovir",
+"userEnteredValue": {
+"stringValue": "Ganciclovir"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Ganciclovir"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV (maintenance)",
+"userEnteredValue": {
+"stringValue": "IV (maintenance)"
+}
+},
+{
+"formattedValue": "Ganciclovir",
+"userEnteredValue": {
+"stringValue": "Ganciclovir"
+}
+}
+]
+},
+{
+"values": [
+{},
+{
+"formattedValue": "Peramivir = Rapiacta"
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"formattedValue": "IV",
+"userEnteredValue": {
+"stringValue": "IV"
+}
+},
+{
+"formattedValue": "Peramivir = Rapiacta",
+"userEnteredValue": {
+"stringValue": "Peramivir = Rapiacta"
+}
+}
+]
+},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{},
+{
+"values": [
+{
+"formattedValue": "250~500mg Amox Q12H",
+"userEnteredValue": {
+"formulaValue": "=ARRAY_CONSTRAIN(ARRAYFORMULA(XLOOKUP($B$10, $AA$4:$AA$114, XLOOKUP($C$2, $AB$2:$AN$2, $AB$4:$AN$114))), 1, 1)"
+}
+}
+]
+}
+]
+}

@@ -1,0 +1,20 @@
+{
+  "_about": "Values shown on the 操作區 tab of the Google Sheet at export time (2026-12-10), copied from the Sheets API (formattedValue). The inputs are the ones in the Sheet at that moment.",
+  "inputs": { "C3_gender": "M", "C4_age": 65, "C5_weightKg": 60, "C6_creatinine": 5, "C7_dialysis": "Not under dialysis", "G3_drug": "Teicoplanin", "G4_height": "" },
+  "outputs": {
+    "C2_crcl": "12.50",
+    "E4_age_mark": "✅",
+    "E5_weight_mark": "✅",
+    "E6_creatinine_mark": "✅",
+    "G5_caution": "Not removed by HD; \nTarget trough (Normal): >15 μg/mL; \nTarget trough (Bone and joint): >20 μg/mL; \nTarget trough (Endocarditis): >30 μg/mL",
+    "G10_text_note": "",
+    "G11_routes": ["IV", "IV (感染科建議)", "IV (Bone and joint)", "IV (Endocarditis)"],
+    "H11_doses": [
+      "360 Q12H x3 doses then 360mg Q3D",
+      "600~720 Q12H x3 doses then 480mg Q3D",
+      "720 Q12H x3 doses then 720mg Q3D",
+      "720 Q12H x3 doses then 720mg Q3D"
+    ]
+  },
+  "data_area": { "B2": "12.50", "C2": "10~15" }
+}
