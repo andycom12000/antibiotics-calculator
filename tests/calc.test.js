@@ -59,16 +59,35 @@ test('input marks at the exported inputs equal 操作區!E4:E6', () => {
     assert.equal(mark(w.creatinine), SNAPSHOT.outputs.E6_creatinine_mark);
 });
 
-test('Teicoplanin view equals 操作區!G5, G10, G11 and H11 at export', () => {
+test('Teicoplanin view equals 操作區!G5, G10, F11 and G11 at export', () => {
     const i = SNAPSHOT.inputs;
     const s = AntiCalc.renalStatus({ sex: i.C3_gender, age: i.C4_age, weightKg: i.C5_weightKg, creatinine: i.C6_creatinine, dialysis: i.C7_dialysis });
     const d = drug(i.G3_drug);
     const regs = AntiCalc.regimens(d, s.band, { sex: i.C3_gender, weightKg: i.C5_weightKg, heightCm: null });
-    assert.deepEqual(regs.map(r => r.route), SNAPSHOT.outputs.G11_routes);
-    assert.deepEqual(regs.map(r => r.text), SNAPSHOT.outputs.H11_doses);
+    assert.deepEqual(regs.map(r => r.route), SNAPSHOT.outputs.F11_routes);
+    assert.deepEqual(regs.map(r => r.text), SNAPSHOT.outputs.G11_doses);
     const notes = AntiCalc.drugNotes(d);
     assert.equal(notes.caution, SNAPSHOT.outputs.G5_caution);
     assert.equal(notes.textNote, SNAPSHOT.outputs.G10_text_note);
+});
+
+test('a second Sheet view (original Branch sheet: F, 71 y, 34.6 kg, Cr 0.58, Ciprofloxacin) matches', () => {
+    const snap = require('./fixtures/operation-area-original-branch.json');
+    const i = snap.inputs;
+    const s = AntiCalc.renalStatus({ sex: i.C3_gender, age: i.C4_age, weightKg: i.C5_weightKg, creatinine: i.C6_creatinine, dialysis: i.C7_dialysis });
+    assert.equal(s.display, snap.outputs.C2_crcl);
+    assert.equal(DATA.bands.find(b => b.column === s.band).label, snap.expectedBand);
+    const w = AntiCalc.inputWarnings({ age: i.C4_age, weightKg: i.C5_weightKg, creatinine: i.C6_creatinine });
+    const mark = (b) => (b ? '❗❗' : '✅');
+    assert.deepEqual([mark(w.age), mark(w.weightKg), mark(w.creatinine)],
+        [snap.outputs.E4_age_mark, snap.outputs.E5_weight_mark, snap.outputs.E6_creatinine_mark]);
+    const d = drug(i.G3_drug);
+    const regs = AntiCalc.regimens(d, s.band, { sex: i.C3_gender, weightKg: i.C5_weightKg, heightCm: null });
+    assert.deepEqual(regs.map(r => r.route), snap.outputs.F11_routes);
+    assert.deepEqual(regs.map(r => r.text), snap.outputs.G11_doses);
+    const notes = AntiCalc.drugNotes(d);
+    assert.equal(notes.caution, snap.outputs.G5_caution);
+    assert.equal(notes.textNote, snap.outputs.G10_text_note);
 });
 
 test('with no filter ticked, the list holds every drug in 資料區!AA (as 資料區!B4 did)', () => {
@@ -154,7 +173,7 @@ test('filters: AND across ticked columns; any non-empty cell counts; a drug show
     assert.deepEqual(names(['P', 'R']), ['Daptomycin', 'Linezolid (ZYVOX)', 'Tigecycline']); // MRSA + VRE
     assert.deepEqual(names(['S']), ['Unasyn = Amsulber (Ampicillin + Sulbactam)', 'Brosym (cefoperazone + sulbactam)(3°)',
         'Ertapenem', 'Culin (Imipenem + Cilastatin)', 'Meropenem', 'Doripenem', 'Colistin (polymyxin E)']); // MDRAB
-    // Unasyn row 7 alone carries MDRAB, but both Unasyn rows are shown, as in 操作區!G11.
+    // Unasyn row 7 alone carries MDRAB, but both Unasyn rows are shown, as in 操作區!F11:G11.
     const unasyn = AntiCalc.filterDrugs(DATA.drugs, ['S'])[0];
     assert.equal(AntiCalc.regimens(unasyn, 'AM', { weightKg: 60 }).length, 2);
     // GNB, Enterobacteriaceae and A.b. have no entries in the Sheet, so ticking one empties the list.

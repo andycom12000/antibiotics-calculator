@@ -8,8 +8,8 @@
     "E6_creatinine_mark": "✅",
     "G5_caution": "Not removed by HD; \nTarget trough (Normal): >15 μg/mL; \nTarget trough (Bone and joint): >20 μg/mL; \nTarget trough (Endocarditis): >30 μg/mL",
     "G10_text_note": "",
-    "G11_routes": ["IV", "IV (感染科建議)", "IV (Bone and joint)", "IV (Endocarditis)"],
-    "H11_doses": [
+    "F11_routes": ["IV", "IV (感染科建議)", "IV (Bone and joint)", "IV (Endocarditis)"],
+    "G11_doses": [
       "360 Q12H x3 doses then 360mg Q3D",
       "600~720 Q12H x3 doses then 480mg Q3D",
       "720 Q12H x3 doses then 720mg Q3D",

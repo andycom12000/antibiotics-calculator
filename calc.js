@@ -311,10 +311,10 @@
     }
 
     /**
-     * 操作區!G11 / H11 — every row of the chosen drug (not only the rows that
+     * 操作區!F11 / G11 — every row of the chosen drug (not only the rows that
      * passed the filter), with its route (Z) and the dose in the band column:
-     *   G11 = FILTER('資料區'!$Z$4:$Z$114, '資料區'!$AA$4:$AA$114=$G$3)
-     *   H11 = FILTER(XLOOKUP('資料區'!$C$2, '資料區'!$AB$2:$AO$2, '資料區'!$AB$4:$AO$231),
+     *   F11 = FILTER('資料區'!$Z$4:$Z$114, '資料區'!$AA$4:$AA$114=$G$3)
+     *   G11 = FILTER(XLOOKUP('資料區'!$C$2, '資料區'!$AB$2:$AO$2, '資料區'!$AB$4:$AO$231),
      *                '資料區'!$AA$4:$AA$231=$G$3)
      */
     function regimens(drug, band, ctx) {

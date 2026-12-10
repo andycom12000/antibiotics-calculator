@@ -22,7 +22,7 @@ const output = process.argv[3] || path.join(ROOT, 'data.js');
 // ─── Sheet layout ────────────────────────────────────────────
 
 const FIRST_DATA_ROW = 4;
-// 操作區!G11 reads routes from rows 4..114 only; other formulas read further.
+// 操作區!F11 reads routes from rows 4..114 only; other formulas read further.
 const LAST_ROW_ALL_FORMULAS_READ = 114;
 
 // 資料區 row 1 links each filter column to a checkbox on 操作區;
@@ -114,7 +114,7 @@ function build(grid) {
     for (const { row, cells } of grid.slice(FIRST_DATA_ROW - 1)) {
         const name = text(cells, 'AA');
         if (!name) { flushBlock(); continue; }
-        if (row > LAST_ROW_ALL_FORMULAS_READ) warnings.push(`row ${row} is past row ${LAST_ROW_ALL_FORMULAS_READ}; 操作區!G11 will not show its route`);
+        if (row > LAST_ROW_ALL_FORMULAS_READ) warnings.push(`row ${row} is past row ${LAST_ROW_ALL_FORMULAS_READ}; 操作區!F11 will not show its route`);
 
         const label = text(cells, 'Y');
         if (label && !blockHasLabel) { category = label.trim(); blockHasLabel = true; }

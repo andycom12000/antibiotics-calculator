@@ -1,0 +1,15 @@
+{
+  "_about": "Values shown on the 操作區 tab of the original sheet \"Anti 自動計算機_Beta_2.3_Branch\" on 2026-12-10, copied from the Sheets API (formattedValue). Its 資料區!A1:BF240 is cell-for-cell the same as the copy that data.js is built from, and its 操作區 formulas are the same; only the inputs differ.",
+  "inputs": { "C3_gender": "F", "C4_age": 71, "C5_weightKg": 34.6, "C6_creatinine": 0.58, "C7_dialysis": "Not under dialysis", "G3_drug": "Ciprofloxacin" },
+  "outputs": {
+    "C2_crcl": "48.59",
+    "E4_age_mark": "✅",
+    "E5_weight_mark": "✅",
+    "E6_creatinine_mark": "✅",
+    "G5_caution": "注意 QTc prolonged",
+    "G10_text_note": "",
+    "F11_routes": ["PO", "PO(XR)(Cystitis)", "PO(XR)(pyelonephritis/cUTI)", "IV"],
+    "G11_doses": ["250~500mg Q12H", "500mg QD", "1g QD", "200~400mg Q8~12H"]
+  },
+  "expectedBand": "40~50"
+}
